@@ -26,6 +26,9 @@ const CONJ_TAB: { id: Tab; label: string; emoji: string } =
 
 const SENTENCES_TAB: { id: Tab; label: string; emoji: string } =
   { id: "sentences", label: "Речення", emoji: "🧩" };
+/** Колода «обери слово в пропуску» — інша назва й значок вкладки. */
+const CHOICE_TAB: { id: Tab; label: string; emoji: string } =
+  { id: "sentences", label: "Вибір", emoji: "🎯" };
 
 const VERB_RE = /^.+(ar|er|ir)$/i;
 
@@ -53,7 +56,7 @@ export function TopicTabs({ grammarText, words, fillWords, quizSentences, conjug
   // Тема без слів (лише урок із граматикою): жодних порожніх карток і тесту
   const tabs = conjugation
     ? [BASE_TABS[0], CONJ_TAB]
-    : sentenceDeck ? [BASE_TABS[0], SENTENCES_TAB]
+    : sentenceDeck ? [BASE_TABS[0], sentenceDeck.kind === "choice" ? CHOICE_TAB : SENTENCES_TAB]
     : words.length === 0 ? [BASE_TABS[0]]
     : isVerbTopic ? [...BASE_TABS, FILL_TAB] : BASE_TABS;
 

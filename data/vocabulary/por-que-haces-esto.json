@@ -1,0 +1,222 @@
+{
+  "id": "por-que-haces-esto",
+  "title": "¿Por qué haces esto? — слова з уроку",
+  "description": "Слова з постів і вправ: соцмережі, здоров'я, причини й цілі, а також дієслова для розмови про свої звички",
+  "added_at": "2026-12-05T09:30:00+02:00",
+  "groups": [
+    {
+      "id": "palabras",
+      "title": "Слова й вирази",
+      "emoji": "💬",
+      "words": [
+        {
+          "spanish": "las redes sociales",
+          "pronunciation": "рЕдес сосьялЕс",
+          "ukrainian": "соціальні мережі",
+          "part_of_speech": "noun",
+          "emoji": "📱",
+          "sound_association": "«редес» → РЕДАГУВАТИ — редагуєш пост у мережі; «сосьялес» — те саме слово, що «соціальні»",
+          "example_es": "Uso las redes sociales para hablar con mis amigos.",
+          "example_uk": "Користуюся соцмережами, щоб спілкуватися з друзями."
+        },
+        {
+          "spanish": "la espalda",
+          "pronunciation": "еспАльда",
+          "ukrainian": "спина",
+          "part_of_speech": "noun",
+          "emoji": "🔙",
+          "sound_association": "«еспальда» → СПАЛЬНЯ — у спальні лежиш на спині",
+          "example_es": "Tengo problemas de espalda.",
+          "example_uk": "У мене проблеми зі спиною."
+        },
+        {
+          "spanish": "sano/a",
+          "pronunciation": "сАно",
+          "ukrainian": "здоровий",
+          "part_of_speech": "adjective",
+          "emoji": "🥗",
+          "sound_association": "«сано» → САНАТОРІЙ — у санаторії стаєш здоровим",
+          "example_es": "Hago ejercicio para estar sana.",
+          "example_uk": "Займаюся спортом, щоб бути здоровою."
+        },
+        {
+          "spanish": "la lengua extranjera",
+          "pronunciation": "лЕнгуа екстранхЕра",
+          "ukrainian": "іноземна мова",
+          "part_of_speech": "noun",
+          "emoji": "🌍",
+          "sound_association": "«ленгуа» → ЛІНГВІСТ — той, хто вивчає мови; «екстранхера» → ЕКСТРА-чужа, зовнішня: іноземна",
+          "example_es": "¿Por qué aprendéis lenguas extranjeras?",
+          "example_uk": "Чому ви вчите іноземні мови?"
+        },
+        {
+          "spanish": "el placer",
+          "pronunciation": "пласЕр",
+          "ukrainian": "задоволення, насолода",
+          "part_of_speech": "noun",
+          "emoji": "😌",
+          "sound_association": "«пласер» → ПЛЕЄР — слухаєш музику в плеєрі із задоволенням",
+          "example_es": "Escucho música por placer.",
+          "example_uk": "Слухаю музику для задоволення."
+        },
+        {
+          "spanish": "además",
+          "pronunciation": "адемАс",
+          "ukrainian": "крім того, до того ж",
+          "part_of_speech": "adverb",
+          "emoji": "➕",
+          "sound_association": "«адемас» → «А ДЕ ЩЕ?» — і ще, крім того",
+          "example_es": "Además, me encanta la música.",
+          "example_uk": "Крім того, я обожнюю музику."
+        },
+        {
+          "spanish": "todo el mundo",
+          "pronunciation": "тОдо ель мУндо",
+          "ukrainian": "усі, весь світ",
+          "part_of_speech": "phrase",
+          "emoji": "🌐",
+          "sound_association": "«мундо» → МУНДІАЛЬ — чемпіонат світу дивиться весь світ: усі",
+          "example_es": "Todo el mundo habla español aquí.",
+          "example_uk": "Тут усі говорять іспанською."
+        },
+        {
+          "spanish": "el motivo",
+          "pronunciation": "мотІво",
+          "ukrainian": "причина, мотив",
+          "part_of_speech": "noun",
+          "emoji": "🔎",
+          "sound_association": "«мотиво» → МОТИВ — те саме слово, що українське",
+          "example_es": "Mi motivo es mi trabajo.",
+          "example_uk": "Моя причина — моя робота."
+        },
+        {
+          "spanish": "el estrés",
+          "pronunciation": "естрЕс",
+          "ukrainian": "стрес",
+          "part_of_speech": "noun",
+          "emoji": "😰",
+          "sound_association": "«естрес» → СТРЕС — те саме слово, що українське",
+          "example_es": "Tengo mucho estrés en el trabajo.",
+          "example_uk": "На роботі в мене багато стресу."
+        },
+        {
+          "spanish": "la obligación",
+          "pronunciation": "облігасьйОН",
+          "ukrainian": "обов'язок, зобов'язання",
+          "part_of_speech": "noun",
+          "emoji": "📋",
+          "sound_association": "«облігасьйон» → ОБЛІГАЦІЯ — це зобов'язання: обов'язок",
+          "example_es": "Lo hago por placer, no por obligación.",
+          "example_uk": "Роблю це для задоволення, а не з обов'язку."
+        }
+      ]
+    },
+    {
+      "id": "verbos",
+      "title": "Дієслова",
+      "emoji": "🔄",
+      "words": [
+        {
+          "spanish": "relajar(se)",
+          "pronunciation": "релахАр(се)",
+          "ukrainian": "розслабляти(ся)",
+          "part_of_speech": "verb",
+          "emoji": "🧘",
+          "sound_association": "«релахар» → РЕЛАКС — те саме слово: розслабитися",
+          "example_es": "Quiero relajarme después del trabajo.",
+          "example_uk": "Хочу розслабитися після роботи."
+        },
+        {
+          "spanish": "aburrirse",
+          "pronunciation": "абуррІрсе",
+          "ukrainian": "нудьгувати",
+          "part_of_speech": "verb",
+          "emoji": "🥱",
+          "sound_association": "«абуррір» ≈ BORING (англ.) — «боринг»: нудьгувати",
+          "example_es": "Me aburro en el metro.",
+          "example_uk": "Мені нудно в метро."
+        },
+        {
+          "spanish": "regresar",
+          "pronunciation": "регресАр",
+          "ukrainian": "повертатися",
+          "part_of_speech": "verb",
+          "emoji": "↩️",
+          "sound_association": "«регресар» → РЕГРЕС — рух назад: повертатися",
+          "example_es": "Regreso del trabajo a las seis.",
+          "example_uk": "Повертаюся з роботи о шостій."
+        },
+        {
+          "spanish": "sentirse",
+          "pronunciation": "сентІрсе",
+          "ukrainian": "почуватися",
+          "part_of_speech": "verb",
+          "emoji": "🙂",
+          "sound_association": "«сентірсе» → СЕНТИМЕНТ — відчуття: почуватися",
+          "example_es": "Hoy me siento muy bien.",
+          "example_uk": "Сьогодні я почуваюся дуже добре."
+        },
+        {
+          "spanish": "ahorrar",
+          "pronunciation": "аоррАр",
+          "ukrainian": "заощаджувати",
+          "part_of_speech": "verb",
+          "emoji": "🐷",
+          "sound_association": "«аоррар» → ХОРОР — страшно, коли гроші зникають: тому заощаджуєш",
+          "example_es": "Quiero ahorrar dinero.",
+          "example_uk": "Хочу заощаджувати гроші."
+        },
+        {
+          "spanish": "desconectar",
+          "pronunciation": "десконектАр",
+          "ukrainian": "відключитися, відпочити від",
+          "part_of_speech": "verb",
+          "emoji": "🔌",
+          "sound_association": "«десконектар» → ДИСКОНЕКТ (англ. disconnect) — відключитися",
+          "example_es": "Escucho música para desconectar del trabajo.",
+          "example_uk": "Слухаю музику, щоб відключитися від роботи."
+        },
+        {
+          "spanish": "concentrarse",
+          "pronunciation": "консентрАрсе",
+          "ukrainian": "зосередитися",
+          "part_of_speech": "verb",
+          "emoji": "🎯",
+          "sound_association": "«консентрарсе» → КОНЦЕНТРАЦІЯ — те саме слово: зосередитися",
+          "example_es": "Escucho música para concentrarme cuando estudio.",
+          "example_uk": "Слухаю музику, щоб зосередитися, коли вчуся."
+        },
+        {
+          "spanish": "mudarse",
+          "pronunciation": "мудАрсе",
+          "ukrainian": "переїжджати",
+          "part_of_speech": "verb",
+          "emoji": "📦",
+          "sound_association": "«мударсе» → МУДРЕ рішення — змінити місце: переїхати",
+          "example_es": "Mi amiga se muda a Brasil.",
+          "example_uk": "Моя подруга переїжджає до Бразилії."
+        },
+        {
+          "spanish": "pedir perdón",
+          "pronunciation": "педІр пердОН",
+          "ukrainian": "просити вибачення",
+          "part_of_speech": "verb",
+          "emoji": "🙏",
+          "sound_association": "«пердон» → ПАРДОН — те саме слово; pedir — просити (як у ana-y-pablo)",
+          "example_es": "Pido perdón por llegar tarde.",
+          "example_uk": "Прошу вибачення, що запізнився."
+        },
+        {
+          "spanish": "perder peso",
+          "pronunciation": "пердЕр пЕсо",
+          "ukrainian": "худнути, втрачати вагу",
+          "part_of_speech": "verb",
+          "emoji": "⚖️",
+          "sound_association": "«пердер» → perder (губити, як у gustar) + «песо» → ПЕС — пес втрачає вагу: худнути",
+          "example_es": "Quiero perder peso antes del verano.",
+          "example_uk": "Хочу схуднути до літа."
+        }
+      ]
+    }
+  ]
+}

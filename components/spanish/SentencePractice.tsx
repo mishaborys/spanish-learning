@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { checkOrder, shuffledChips } from "@/lib/conjugation/core";
 import {
-  buildSentenceSession, isSentenceSessionFinished, RULE_LABEL, restoreSentenceSession, SENTENCE_SESSION_SIZE,
+  buildSentenceSession, isSentenceSessionFinished, restoreSentenceSession, ruleLabel, SENTENCE_SESSION_SIZE,
   sentenceProgress, sentencesToRetry, type DeckSentence, type SentenceDeck, type SentenceSession,
 } from "@/lib/sentences/core";
 import { loadProgress, saveProgress } from "@/lib/flashcardProgress";
@@ -11,8 +11,9 @@ import { flushSentencesOutbox, queuedCorrectIds, submitSentenceAnswer } from "@/
 import { AUTO_ADVANCE_MS, AutoBar, Body, Footer, Frame, ProgressMeter, WordBuilder } from "@/components/spanish/practice";
 
 /**
- * «Речення»: по-українськи показано речення — склади його іспанською зі слів (натисни або перетягни),
- * на весь екран, як відмінювання. Правильне відкриває наступне саме (смужка), після помилки — кнопка «Далі».
+ * «Речення»: по-українськи показано речення — склади його іспанською зі слів (натисни або перетягни), а в колодах
+ * `kind: "choice"` — обери слово в пропуску (por / para / porque). На весь екран, як відмінювання.
+ * Правильне відкриває наступне саме (смужка), після помилки — кнопка «Далі».
  * Прогрес — частка УСІХ речень колоди, які вже складали правильно; кожна відповідь іде на сервер через чергу.
  */
 export function SentencePractice({ deck, initialDone }: { deck: SentenceDeck; initialDone: string[] }) {
@@ -51,7 +52,7 @@ export function SentencePractice({ deck, initialDone }: { deck: SentenceDeck; in
 
   const resumable = session && !isSentenceSessionFinished(session) ? session : null;
   if (!open || !session) {
-    return <Start resume={resumable && { index: resumable.index, total: resumable.ids.length }} progress={progress}
+    return <Start deck={deck} resume={resumable && { index: resumable.index, total: resumable.ids.length }} progress={progress}
       onStart={begin} onResume={() => setOpen(true)} />;
   }
 
@@ -60,14 +61,14 @@ export function SentencePractice({ deck, initialDone }: { deck: SentenceDeck; in
   const record = (correct: boolean) => setSession(s => s && ({ ...s, index: s.index + 1, results: [...s.results, correct] }));
 
   return (
-    <Frame label={round > 1 ? "повтор помилок" : "Речення"} counter={done ? undefined : `${index + 1} / ${ids.length}`}
+    <Frame label={round > 1 ? "повтор помилок" : deck.kind === "choice" ? "Вибір" : "Речення"} counter={done ? undefined : `${index + 1} / ${ids.length}`}
       progress={Math.min(index, ids.length) / ids.length} onClose={() => setOpen(false)}>
       {done ? (
         <Summary session={session} byId={byId} progress={progress} gained={gained}
           onRetry={() => setSession(s => s && ({ round: s.round + 1, ids: sentencesToRetry(s), index: 0, results: [] }))}
           onMore={begin} />
       ) : (
-        <Item key={`${round}-${index}`} sentence={byId.get(ids[index])!} last={index === ids.length - 1}
+        <Item key={`${round}-${index}`} deck={deck} sentence={byId.get(ids[index])!} last={index === ids.length - 1}
           onAnswer={correct => answer(ids[index], correct)} onDone={record} />
       )}
     </Frame>
@@ -75,7 +76,8 @@ export function SentencePractice({ deck, initialDone }: { deck: SentenceDeck; in
 }
 
 /** Початковий екран у темі: одна кнопка. Недопройдену сесію можна продовжити. */
-function Start({ resume, progress, onStart, onResume }: {
+function Start({ deck, resume, progress, onStart, onResume }: {
+  deck: SentenceDeck;
   resume: { index: number; total: number } | null;
   progress: { done: number; total: number };
   onStart: () => void;
@@ -83,10 +85,12 @@ function Start({ resume, progress, onStart, onResume }: {
 }) {
   return (
     <div className="rounded-3xl border bg-card p-6 text-center space-y-4">
-      <p className="text-4xl">🧩</p>
+      <p className="text-4xl">{deck.kind === "choice" ? "🎯" : "🧩"}</p>
       <div className="space-y-1">
-        <p className="font-semibold text-lg">{SENTENCE_SESSION_SIZE} речень</p>
-        <p className="text-sm text-muted-foreground">Склади речення зі слів і прийменників уроку.</p>
+        <p className="font-semibold text-lg">{SENTENCE_SESSION_SIZE} {deck.kind === "choice" ? "питань" : "речень"}</p>
+        <p className="text-sm text-muted-foreground">
+          {deck.intro ?? (deck.kind === "choice" ? "Обери слово в пропуску." : "Склади речення зі слів і прийменників уроку.")}
+        </p>
       </div>
       <ProgressMeter done={progress.done} total={progress.total} />
       {resume ? (
@@ -109,8 +113,9 @@ function Start({ resume, progress, onStart, onResume }: {
   );
 }
 
-/** Одне речення: скласти зі слів. Правильне — наступне саме; помилка — кнопка «Далі». */
-function Item({ sentence, last, onAnswer, onDone }: {
+/** Одне питання: скласти речення зі слів чи обрати слово в пропуску. Правильне — наступне саме; помилка — «Далі». */
+function Item({ deck, sentence, last, onAnswer, onDone }: {
+  deck: SentenceDeck;
   sentence: DeckSentence;
   last: boolean;
   /** Відповідь дано: зараховуємо в прогрес одразу. */
@@ -143,7 +148,10 @@ function Item({ sentence, last, onAnswer, onDone }: {
   // Після помилки курсор — на «Далі», щоб працював Enter
   useEffect(() => { if (result === false) nextRef.current?.focus(); }, [result]);
 
-  const rules = (sentence.tags ?? []).map(t => RULE_LABEL[t]);
+  const rules = (sentence.tags ?? []).map(t => ruleLabel(deck, t));
+  if (deck.kind === "choice") {
+    return <ChoiceItem sentence={sentence} rules={rules} last={last} onAnswer={onAnswer} onDone={onDone} />;
+  }
   return (
     <>
       <Body>
@@ -180,6 +188,85 @@ function Item({ sentence, last, onAnswer, onDone }: {
         ) : (
           <button ref={nextRef} type="button" onClick={() => onDone(false)}
             className="w-full min-h-[52px] rounded-2xl bg-primary text-primary-foreground text-sm font-medium active:scale-[0.98] transition-all">
+            {last ? "До підсумку" : "Далі →"}
+          </button>
+        )}
+      </Footer>
+    </>
+  );
+}
+
+/** Питання «обери слово»: речення з пропуском угорі, варіанти закріплені знизу. Дотик одразу перевіряє. */
+function ChoiceItem({ sentence, rules, last, onAnswer, onDone }: {
+  sentence: DeckSentence;
+  rules: string[];
+  last: boolean;
+  onAnswer: (correct: boolean) => void;
+  onDone: (correct: boolean) => void;
+}) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const doneRef = useRef(onDone);
+  useEffect(() => { doneRef.current = onDone; });
+  const result = picked === null ? null : picked === sentence.answer;
+
+  const pick = (option: string) => {
+    if (picked !== null) return;
+    setPicked(option);
+    onAnswer(option === sentence.answer);
+  };
+
+  // Правильно: за кілька секунд саме відкривається наступне. Кнопка «Далі» є лише після помилки
+  useEffect(() => {
+    if (result !== true) return;
+    const timer = setTimeout(() => doneRef.current(true), AUTO_ADVANCE_MS);
+    return () => clearTimeout(timer);
+  }, [result]);
+  useEffect(() => { if (result === false) nextRef.current?.focus(); }, [result]);
+
+  const [before, after] = sentence.blank!.split("___");
+  return (
+    <>
+      <Body>
+        <div className="rounded-3xl border bg-card p-4 text-center space-y-1">
+          <p className="text-xs uppercase tracking-wide text-muted-foreground">Що в пропуску?</p>
+          <p className="text-base text-muted-foreground leading-snug">{sentence.uk}</p>
+        </div>
+
+        <p className="rounded-3xl border bg-card px-4 py-5 text-center text-xl font-semibold leading-relaxed">
+          {before}
+          <span data-gap className={`inline-block min-w-[4.5rem] mx-1 px-2 rounded-lg border-2 border-dashed align-baseline ${
+            result === null ? "border-muted-foreground/50 text-transparent" : result ? "swipe-counter-known" : "swipe-counter-unknown"}`}>
+            {picked ?? "_"}
+          </span>
+          {after}
+        </p>
+
+        {result !== null && (
+          <div className={`rounded-2xl border-2 px-3 py-2 text-center text-sm ${result ? "swipe-counter-known" : "swipe-counter-unknown"}`}>
+            {result ? "Правильно!" : <>Правильно: <strong className="text-base">{sentence.answer}</strong></>}
+            {!result && <strong className="text-base block">{sentence.es}</strong>}
+            {sentence.note && <span className="block text-xs opacity-80">{sentence.note}</span>}
+            {rules.length > 0 && <span className="block text-xs opacity-80">{rules.join(" · ")}</span>}
+          </div>
+        )}
+      </Body>
+
+      <Footer>
+        {result === null ? (
+          <div className={`grid gap-2 ${sentence.options!.length > 2 ? "grid-cols-3" : "grid-cols-2"}`}>
+            {sentence.options!.map(option => (
+              <button key={option} type="button" onClick={() => pick(option)}
+                className="min-h-[56px] rounded-2xl border-2 bg-background text-base font-semibold hover:bg-accent/40 active:scale-[0.97] transition-all">
+                {option}
+              </button>
+            ))}
+          </div>
+        ) : result ? (
+          <div className="min-h-[56px] flex items-center"><AutoBar /></div>
+        ) : (
+          <button ref={nextRef} type="button" onClick={() => onDone(false)}
+            className="w-full min-h-[56px] rounded-2xl bg-primary text-primary-foreground text-sm font-medium active:scale-[0.98] transition-all">
             {last ? "До підсумку" : "Далі →"}
           </button>
         )}

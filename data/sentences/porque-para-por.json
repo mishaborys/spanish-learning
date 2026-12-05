@@ -1,0 +1,649 @@
+{
+  "id": "porque-para-por",
+  "kind": "choice",
+  "title": "porque, para, por — вибір слова",
+  "intro": "Обери слово в пропуску: por, para чи porque.",
+  "rules": {
+    "para": "para + інфінітив — мета",
+    "porque": "porque + дієслово — причина",
+    "por": "por + іменник — причина-мотив",
+    "tiempo": "por la mañana / tarde / noche — частина дня",
+    "pregunta": "¿por qué? — питання, porque — відповідь",
+    "paraque": "¿para qué? — питання про мету"
+  },
+  "sentences": [
+    {
+      "id": "c01",
+      "blank": "Estudio español ___ trabajar en Madrid.",
+      "es": "Estudio español para trabajar en Madrid.",
+      "uk": "Вчу іспанську, щоб працювати в Мадриді.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (trabajar)"
+    },
+    {
+      "id": "c02",
+      "blank": "Hago yoga ___ relajarme después del trabajo.",
+      "es": "Hago yoga para relajarme después del trabajo.",
+      "uk": "Займаюся йогою, щоб розслабитися після роботи.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (relajarme)"
+    },
+    {
+      "id": "c03",
+      "blank": "Uso las redes sociales ___ hablar con mis amigos.",
+      "es": "Uso las redes sociales para hablar con mis amigos.",
+      "uk": "Користуюся соцмережами, щоб спілкуватися з друзями.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (hablar)"
+    },
+    {
+      "id": "c04",
+      "blank": "Cocino en casa ___ ahorrar dinero.",
+      "es": "Cocino en casa para ahorrar dinero.",
+      "uk": "Готую вдома, щоб заощадити гроші.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (ahorrar)"
+    },
+    {
+      "id": "c05",
+      "blank": "Escucho música ___ descansar un poco.",
+      "es": "Escucho música para descansar un poco.",
+      "uk": "Слухаю музику, щоб трохи відпочити.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (descansar)"
+    },
+    {
+      "id": "c06",
+      "blank": "Viajo ___ ver a mi familia.",
+      "es": "Viajo para ver a mi familia.",
+      "uk": "Подорожую, щоб побачити свою родину.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (ver)"
+    },
+    {
+      "id": "c07",
+      "blank": "Voy al gimnasio ___ tener más energía.",
+      "es": "Voy al gimnasio para tener más energía.",
+      "uk": "Ходжу в спортзал, щоб мати більше енергії.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (tener)"
+    },
+    {
+      "id": "c08",
+      "blank": "Juego a videojuegos ___ divertirme con mis amigos.",
+      "es": "Juego a videojuegos para divertirme con mis amigos.",
+      "uk": "Граю у відеоігри, щоб веселитися з друзями.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (divertirme)"
+    },
+    {
+      "id": "c09",
+      "blank": "Medito cada noche ___ dormir mejor.",
+      "es": "Medito cada noche para dormir mejor.",
+      "uk": "Медитую щовечора, щоб краще спати.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (dormir)"
+    },
+    {
+      "id": "c14",
+      "blank": "Aprendo guitarra ___ tocar en una banda.",
+      "es": "Aprendo guitarra para tocar en una banda.",
+      "uk": "Вчуся грати на гітарі, щоб грати в гурті.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "після пропуску дієслово в інфінітиві — це мета: para (tocar)"
+    },
+    {
+      "id": "c15",
+      "blank": "Guardo el móvil en la mochila ___ no distraerme.",
+      "es": "Guardo el móvil en la mochila para no distraerme.",
+      "uk": "Ховаю телефон у рюкзак, щоб не відволікатися.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "para",
+      "tags": [
+        "para"
+      ],
+      "note": "мета, а після para — інфінітив (no distraerme)"
+    },
+    {
+      "id": "c16",
+      "blank": "Aprendo francés ___ me encanta París.",
+      "es": "Aprendo francés porque me encanta París.",
+      "uk": "Вчу французьку, бо мені дуже подобається Париж.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (me encanta)"
+    },
+    {
+      "id": "c17",
+      "blank": "No salgo hoy ___ estoy muy cansado.",
+      "es": "No salgo hoy porque estoy muy cansado.",
+      "uk": "Сьогодні не виходжу, бо дуже втомлений.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (estoy)"
+    },
+    {
+      "id": "c18",
+      "blank": "Hago ejercicio ___ me siento mejor.",
+      "es": "Hago ejercicio porque me siento mejor.",
+      "uk": "Займаюся спортом, бо краще почуваюся.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (me siento)"
+    },
+    {
+      "id": "c19",
+      "blank": "Leo mucho ___ me relaja.",
+      "es": "Leo mucho porque me relaja.",
+      "uk": "Багато читаю, бо це мене розслабляє.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (me relaja)"
+    },
+    {
+      "id": "c20",
+      "blank": "Escucho jazz ___ me gusta el saxofón.",
+      "es": "Escucho jazz porque me gusta el saxofón.",
+      "uk": "Слухаю джаз, бо мені подобається саксофон.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (me gusta)"
+    },
+    {
+      "id": "c21",
+      "blank": "Viajo en tren ___ no tengo coche.",
+      "es": "Viajo en tren porque no tengo coche.",
+      "uk": "Подорожую потягом, бо в мене немає машини.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (no tengo)"
+    },
+    {
+      "id": "c22",
+      "blank": "Cocino mucho ___ vivo solo.",
+      "es": "Cocino mucho porque vivo solo.",
+      "uk": "Багато готую, бо живу сам.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (vivo)"
+    },
+    {
+      "id": "c23",
+      "blank": "No uso las redes sociales ___ pierdo mucho tiempo.",
+      "es": "No uso las redes sociales porque pierdo mucho tiempo.",
+      "uk": "Не користуюся соцмережами, бо втрачаю багато часу.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (pierdo)"
+    },
+    {
+      "id": "c24",
+      "blank": "Estudio por la tarde ___ por la mañana trabajo.",
+      "es": "Estudio por la tarde porque por la mañana trabajo.",
+      "uk": "Вчуся по обіді, бо вранці працюю.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (trabajo); а «por la mañana» — це частина дня"
+    },
+    {
+      "id": "c25",
+      "blank": "Compro fruta ___ quiero comer sano.",
+      "es": "Compro fruta porque quiero comer sano.",
+      "uk": "Купую фрукти, бо хочу їсти здорове.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (quiero)"
+    },
+    {
+      "id": "c28",
+      "blank": "Medito ___ tengo mucho estrés.",
+      "es": "Medito porque tengo mucho estrés.",
+      "uk": "Медитую, бо маю багато стресу.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "porque",
+      "tags": [
+        "porque"
+      ],
+      "note": "після пропуску дієслово в особовій формі — це причина: porque (tengo)"
+    },
+    {
+      "id": "c30",
+      "blank": "Voy al médico ___ un problema de espalda.",
+      "es": "Voy al médico por un problema de espalda.",
+      "uk": "Іду до лікаря через проблему зі спиною.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (un problema)"
+    },
+    {
+      "id": "c31",
+      "blank": "Vivo en Madrid ___ mi trabajo.",
+      "es": "Vivo en Madrid por mi trabajo.",
+      "uk": "Живу в Мадриді через роботу.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (mi trabajo)"
+    },
+    {
+      "id": "c32",
+      "blank": "Cocino ___ placer, no por obligación.",
+      "es": "Cocino por placer, no por obligación.",
+      "uk": "Готую для задоволення, а не з обов'язку.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (placer)"
+    },
+    {
+      "id": "c33",
+      "blank": "Llego tarde ___ el tráfico.",
+      "es": "Llego tarde por el tráfico.",
+      "uk": "Запізнююсь через затори.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (el tráfico)"
+    },
+    {
+      "id": "c34",
+      "blank": "Cancelamos la fiesta ___ la lluvia.",
+      "es": "Cancelamos la fiesta por la lluvia.",
+      "uk": "Скасовуємо вечірку через дощ.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (la lluvia)"
+    },
+    {
+      "id": "c35",
+      "blank": "Estoy cansado ___ el calor.",
+      "es": "Estoy cansado por el calor.",
+      "uk": "Я втомлений через спеку.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (el calor)"
+    },
+    {
+      "id": "c37",
+      "blank": "Me gusta Italia ___ su comida.",
+      "es": "Me gusta Italia por su comida.",
+      "uk": "Мені подобається Італія через її кухню.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (su comida)"
+    },
+    {
+      "id": "c38",
+      "blank": "Elijo este curso ___ el precio.",
+      "es": "Elijo este curso por el precio.",
+      "uk": "Обираю цей курс через ціну.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "por"
+      ],
+      "note": "після пропуску іменник (без дієслова) — це причина-мотив: por (el precio)"
+    },
+    {
+      "id": "c39",
+      "blank": "Estudio ___ la mañana, antes de trabajar.",
+      "es": "Estudio por la mañana, antes de trabajar.",
+      "uk": "Вчуся вранці, перед роботою.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "tiempo"
+      ],
+      "note": "por la mañana / tarde / noche — частина дня, не причина: завжди por"
+    },
+    {
+      "id": "c40",
+      "blank": "Hago ejercicio ___ la tarde.",
+      "es": "Hago ejercicio por la tarde.",
+      "uk": "Займаюся спортом по обіді.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "tiempo"
+      ],
+      "note": "por la mañana / tarde / noche — частина дня, не причина: завжди por"
+    },
+    {
+      "id": "c41",
+      "blank": "No duermo bien ___ la noche.",
+      "es": "No duermo bien por la noche.",
+      "uk": "Погано сплю вночі.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": "por",
+      "tags": [
+        "tiempo"
+      ],
+      "note": "por la mañana / tarde / noche — частина дня, не причина: завжди por"
+    },
+    {
+      "id": "c42",
+      "blank": "¿___ aprendes alemán?",
+      "es": "¿Por qué aprendes alemán?",
+      "uk": "Чому ти вчиш німецьку?",
+      "options": [
+        "Por qué",
+        "Porque"
+      ],
+      "answer": "Por qué",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "питання «чому» — два слова й з наголосом: ¿por qué?"
+    },
+    {
+      "id": "c43",
+      "blank": "¿Por qué escuchas jazz? — ___ me gusta el saxofón.",
+      "es": "¿Por qué escuchas jazz? — Porque me gusta el saxofón.",
+      "uk": "Чому ти слухаєш джаз? — Бо мені подобається саксофон.",
+      "options": [
+        "Por qué",
+        "Porque"
+      ],
+      "answer": "Porque",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "відповідь «бо» — одне слово, без наголосу: porque"
+    },
+    {
+      "id": "c44",
+      "blank": "¿___ haces yoga? — Porque necesito calma.",
+      "es": "¿Por qué haces yoga? — Porque necesito calma.",
+      "uk": "Чому ти займаєшся йогою? — Бо мені потрібен спокій.",
+      "options": [
+        "Por qué",
+        "Porque"
+      ],
+      "answer": "Por qué",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "питання «чому» — два слова й з наголосом: ¿por qué?"
+    },
+    {
+      "id": "c45",
+      "blank": "¿Por qué no sales hoy? — ___ tengo que estudiar.",
+      "es": "¿Por qué no sales hoy? — Porque tengo que estudiar.",
+      "uk": "Чому ти не виходиш сьогодні? — Бо мушу вчитися.",
+      "options": [
+        "Por qué",
+        "Porque"
+      ],
+      "answer": "Porque",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "відповідь «бо» — одне слово, без наголосу: porque"
+    },
+    {
+      "id": "c46",
+      "blank": "¿___ usas tantas redes sociales?",
+      "es": "¿Por qué usas tantas redes sociales?",
+      "uk": "Чому ти користуєшся стількома соцмережами?",
+      "options": [
+        "Por qué",
+        "Porque"
+      ],
+      "answer": "Por qué",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "питання «чому» — два слова й з наголосом: ¿por qué?"
+    },
+    {
+      "id": "c47",
+      "blank": "¿___ sirve este diccionario? — Para aprender palabras nuevas.",
+      "es": "¿Para qué sirve este diccionario? — Para aprender palabras nuevas.",
+      "uk": "Для чого цей словник? — Щоб вивчати нові слова.",
+      "options": [
+        "Por qué",
+        "Para qué"
+      ],
+      "answer": "Para qué",
+      "tags": [
+        "paraque"
+      ],
+      "note": "¿para qué? питає про мету («для чого»); у відповіді — para + інфінітив"
+    },
+    {
+      "id": "c48",
+      "blank": "¿___ usas el diccionario? — Porque no entiendo la palabra.",
+      "es": "¿Por qué usas el diccionario? — Porque no entiendo la palabra.",
+      "uk": "Чому ти користуєшся словником? — Бо не розумію слова.",
+      "options": [
+        "Por qué",
+        "Para qué"
+      ],
+      "answer": "Por qué",
+      "tags": [
+        "pregunta"
+      ],
+      "note": "відповідь з porque — отже, питали «чому»: ¿por qué?"
+    }
+  ]
+}

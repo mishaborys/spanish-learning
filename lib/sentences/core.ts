@@ -15,13 +15,39 @@ export const RULE_LABEL: Record<Rule, string> = {
 
 export type DeckSentence = Sentence & {
   id: string;
-  /** Які правила з уроку тут працюють (показуємо після відповіді). */
-  tags?: Rule[];
+  /** Які правила з уроку тут працюють (показуємо після відповіді); підписи — `deck.rules` або `RULE_LABEL`. */
+  tags?: string[];
   /** Слова зі Словника, які вживаються в реченні. */
   words?: string[];
+  // Лише для колод `kind: "choice"` («обери слово в пропуску»): `es` — повне правильне речення
+  /** Речення з пропуском `___`. */
+  blank?: string;
+  /** Варіанти для пропуску (як їх писати на кнопках). */
+  options?: string[];
+  /** Правильний варіант — один з `options`. */
+  answer?: string;
+  /** Коротке пояснення, чому саме так (показуємо після відповіді). */
+  note?: string;
 };
 
-export type SentenceDeck = { id: string; title: string; sentences: DeckSentence[] };
+/**
+ * Колода вправи «Речення»: `order` (за замовчуванням) — скласти речення зі слів;
+ * `choice` — обрати слово в пропуску (`blank`, `options`, `answer`).
+ */
+export type SentenceDeck = {
+  id: string;
+  title: string;
+  kind?: "order" | "choice";
+  /** Підпис на початковому екрані вправи. */
+  intro?: string;
+  /** Підписи правил для `tags` цієї колоди. */
+  rules?: Record<string, string>;
+  sentences: DeckSentence[];
+};
+
+/** Підпис правила для `tag` у цій колоді. */
+export const ruleLabel = (deck: SentenceDeck, tag: string): string =>
+  deck.rules?.[tag] ?? (RULE_LABEL as Record<string, string>)[tag] ?? tag;
 
 export const SENTENCE_SESSION_SIZE = 10;
 

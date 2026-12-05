@@ -47,6 +47,63 @@ test("кожне правило уроку (el, por, a las, en, a, después de) 
   for (const s of deck.sentences) for (const t of s.tags ?? []) assert.ok(t in RULE_LABEL, `${s.id}: невідоме правило ${t}`);
 });
 
+// ─── Колода «вибір слова» (porque, para, por) ─────────────────────────────────
+
+const choice = loadSentenceDeck("porque-para-por")!;
+const INFINITIVE = /(ar|er|ir)(me|te|se|nos|os)?$/;
+/** Слово після пропуску (заперечення «no» не рахуємо: para no distraerme). */
+const nextWord = (blank: string) => blank.split("___")[1].trim().split(/[\s,.?!—]+/).filter(w => w.toLowerCase() !== "no")[0].toLowerCase();
+
+test("колода «porque, para, por» — вибір слова, підключена до своєї теми", () => {
+  assert.equal(choice.kind, "choice");
+  assert.equal(sentenceDeckForTopic("porque-para-por")?.id, "porque-para-por");
+  assert.ok(choice.sentences.length >= 40);
+  assert.equal(new Set(choice.sentences.map(s => s.id)).size, choice.sentences.length);
+});
+
+test("у кожному питанні один пропуск, правильний варіант серед options, а es — речення з відповіддю", () => {
+  for (const s of choice.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.ok(s.options!.includes(s.answer!), `${s.id}: відповіді немає серед варіантів`);
+    assert.equal(new Set(s.options).size, s.options!.length, `${s.id}: варіанти повторюються`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    for (const t of s.tags ?? []) assert.ok(choice.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+});
+
+test("правило відповідає питанню: para — перед інфінітивом, por/porque — ні; кожного слова достатньо", () => {
+  const by = (tag: string) => choice.sentences.filter(s => s.tags?.includes(tag));
+  for (const s of by("para")) {
+    assert.equal(s.answer, "para", s.id);
+    assert.match(nextWord(s.blank!), INFINITIVE, `${s.id}: після para має бути інфінітив`);
+  }
+  for (const s of by("porque")) assert.equal(s.answer, "porque", s.id);
+  for (const s of by("por")) assert.equal(s.answer, "por", s.id);
+  for (const s of by("tiempo")) assert.equal(s.answer, "por", s.id);
+  for (const tag of ["para", "porque", "por"]) assert.ok(by(tag).length >= 8, `${tag}: замало питань`);
+  // у «por» після пропуску ніколи не інфінітив (крім іменника placer)
+  for (const s of by("por")) {
+    const w = nextWord(s.blank!);
+    assert.ok(!INFINITIVE.test(w) || w === "placer", `${s.id}: після por не має бути інфінітива (${w})`);
+  }
+});
+
+test("варіанти не підказують відповідь: у кожного питання ≥ 2 варіанти, а відповіді розподілені", () => {
+  assert.ok(choice.sentences.every(s => s.options!.length >= 2));
+  const answers = new Set(choice.sentences.map(s => s.answer));
+  for (const a of ["por", "para", "porque", "Por qué", "Porque"]) assert.ok(answers.has(a), a);
+});
+
+test("сесія й прогрес працюють і для колоди з вибором", () => {
+  const s = buildSentenceSession(choice);
+  assert.equal(s.ids.length, 10);
+  assert.ok(s.ids.every(id => choice.sentences.some(x => x.id === id)));
+  assert.deepEqual(parseSentenceAnswers([{ id: "c01", correct: true }], choice), [{ id: "c01", correct: true }]);
+  assert.equal(parseSentenceAnswers([{ id: "s01", correct: true }], choice), null);
+  assert.equal(sentenceProgress(new Set(["c01", "c02"]), choice).total, choice.sentences.length);
+});
+
 // ─── Сесія ────────────────────────────────────────────────────────────────────
 
 test("сесія — 10 різних речень колоди", () => {
