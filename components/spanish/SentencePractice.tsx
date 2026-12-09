@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { checkOrder, shuffledChips } from "@/lib/conjugation/core";
+import { checkForm, checkOrder, shuffledChips } from "@/lib/conjugation/core";
 import {
   buildSentenceSession, isSentenceSessionFinished, restoreSentenceSession, ruleLabel, SENTENCE_SESSION_SIZE,
   sentenceProgress, sentencesToRetry, type DeckSentence, type SentenceDeck, type SentenceSession,
@@ -12,7 +12,8 @@ import { AUTO_ADVANCE_MS, AutoBar, Body, Footer, Frame, ProgressMeter, WordBuild
 
 /**
  * «Речення»: по-українськи показано речення — склади його іспанською зі слів (натисни або перетягни), а в колодах
- * `kind: "choice"` — обери слово в пропуску (por / para / porque). На весь екран, як відмінювання.
+ * `kind: "choice"` — обери слово в пропуску (por / para / porque), в колодах `kind: "fill"` — впиши форму дієслова.
+ * На весь екран, як відмінювання.
  * Правильне відкриває наступне саме (смужка), після помилки — кнопка «Далі».
  * Прогрес — частка УСІХ речень колоди, які вже складали правильно; кожна відповідь іде на сервер через чергу.
  */
@@ -61,7 +62,7 @@ export function SentencePractice({ deck, initialDone }: { deck: SentenceDeck; in
   const record = (correct: boolean) => setSession(s => s && ({ ...s, index: s.index + 1, results: [...s.results, correct] }));
 
   return (
-    <Frame label={round > 1 ? "повтор помилок" : deck.kind === "choice" ? "Вибір" : "Речення"} counter={done ? undefined : `${index + 1} / ${ids.length}`}
+    <Frame label={round > 1 ? "повтор помилок" : deck.kind === "choice" ? "Вибір" : deck.kind === "fill" ? "Вписати" : "Речення"} counter={done ? undefined : `${index + 1} / ${ids.length}`}
       progress={Math.min(index, ids.length) / ids.length} onClose={() => setOpen(false)}>
       {done ? (
         <Summary session={session} byId={byId} progress={progress} gained={gained}
@@ -85,11 +86,12 @@ function Start({ deck, resume, progress, onStart, onResume }: {
 }) {
   return (
     <div className="rounded-3xl border bg-card p-6 text-center space-y-4">
-      <p className="text-4xl">{deck.kind === "choice" ? "🎯" : "🧩"}</p>
+      <p className="text-4xl">{deck.kind === "choice" ? "🎯" : deck.kind === "fill" ? "⌨️" : "🧩"}</p>
       <div className="space-y-1">
         <p className="font-semibold text-lg">{SENTENCE_SESSION_SIZE} {deck.kind === "choice" ? "питань" : "речень"}</p>
         <p className="text-sm text-muted-foreground">
-          {deck.intro ?? (deck.kind === "choice" ? "Обери слово в пропуску." : "Склади речення зі слів і прийменників уроку.")}
+          {deck.intro ?? (deck.kind === "choice" ? "Обери слово в пропуску."
+            : deck.kind === "fill" ? "Впиши потрібну форму дієслова." : "Склади речення зі слів і прийменників уроку.")}
         </p>
       </div>
       <ProgressMeter done={progress.done} total={progress.total} />
@@ -152,6 +154,9 @@ function Item({ deck, sentence, last, onAnswer, onDone }: {
   if (deck.kind === "choice") {
     return <ChoiceItem sentence={sentence} rules={rules} last={last} onAnswer={onAnswer} onDone={onDone} />;
   }
+  if (deck.kind === "fill") {
+    return <FillItem sentence={sentence} last={last} onAnswer={onAnswer} onDone={onDone} />;
+  }
   return (
     <>
       <Body>
@@ -192,6 +197,86 @@ function Item({ deck, sentence, last, onAnswer, onDone }: {
           </button>
         )}
       </Footer>
+    </>
+  );
+}
+
+/**
+ * Питання «впиши форму»: речення з пропуском і дієсловом у дужках. Поле вводу й кнопка закріплені знизу.
+ * Літери перевіряються точно, наголоси й регістр не важливі (як у відмінюванні).
+ */
+function FillItem({ sentence, last, onAnswer, onDone }: {
+  sentence: DeckSentence;
+  last: boolean;
+  onAnswer: (correct: boolean) => void;
+  onDone: (correct: boolean) => void;
+}) {
+  const [typed, setTyped] = useState("");
+  const [result, setResult] = useState<boolean | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const doneRef = useRef(onDone);
+  useEffect(() => { doneRef.current = onDone; });
+
+  const check = () => {
+    if (!typed.trim() || result !== null) return;
+    const ok = checkForm(typed, sentence.answer!);
+    setResult(ok);
+    onAnswer(ok);
+  };
+
+  // Курсор — у поле; після помилки — на «Далі», щоб працював Enter
+  useEffect(() => { inputRef.current?.focus(); }, []);
+  useEffect(() => { if (result === false) nextRef.current?.focus(); }, [result]);
+  // Правильно: за кілька секунд саме відкривається наступне. Кнопка «Далі» є лише після помилки
+  useEffect(() => {
+    if (result !== true) return;
+    const timer = setTimeout(() => doneRef.current(true), AUTO_ADVANCE_MS);
+    return () => clearTimeout(timer);
+  }, [result]);
+
+  const [before, after] = sentence.blank!.split("___");
+  return (
+    <>
+      <Body>
+        <div className="rounded-3xl border bg-card px-4 py-3 text-center">
+          <p className="text-[11px] uppercase tracking-wide text-muted-foreground">Впиши форму дієслова</p>
+          <p className="text-base text-muted-foreground leading-snug">{sentence.uk}</p>
+        </div>
+
+        <p className="rounded-3xl border bg-card px-4 py-4 text-center text-xl font-semibold leading-relaxed">
+          {before}
+          <span data-gap className={`inline-block min-w-[5.5rem] mx-1 px-2 rounded-lg border-2 border-dashed align-baseline ${
+            result === null ? "border-muted-foreground/50" : result ? "swipe-counter-known" : "swipe-counter-unknown"}`}>
+            {typed.trim() || "_"}
+          </span>
+          {after}
+          {sentence.hint && <span data-hint className="block text-base font-medium text-muted-foreground">({sentence.hint})</span>}
+        </p>
+
+        {result !== null && (
+          <div className={`rounded-2xl border-2 px-3 py-2 text-center text-sm ${result ? "swipe-counter-known" : "swipe-counter-unknown"}`}>
+            {result ? "Правильно!" : <>Правильно: <strong className="text-base">{sentence.answer}</strong></>}
+            {sentence.note && <span className="block text-xs opacity-80">{sentence.note}</span>}
+          </div>
+        )}
+      </Body>
+
+      {/* Поле й кнопка закріплені знизу — над клавіатурою */}
+      <form className="shrink-0 space-y-2 pt-2" onSubmit={e => { e.preventDefault(); if (result === null) check(); else if (result === false) onDone(false); }}>
+        <input ref={inputRef} value={typed} onChange={e => setTyped(e.target.value)} disabled={result !== null}
+          autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done"
+          aria-label={`Форма дієслова ${sentence.hint ?? ""}`} placeholder="…"
+          className={`w-full h-14 rounded-2xl border-2 bg-background px-4 text-center text-xl font-medium outline-none focus:border-primary ${
+            result === null ? "" : result ? "swipe-counter-known" : "swipe-counter-unknown"}`} />
+        {/* Після правильної відповіді кнопки немає: смужка заповнюється, і наступне відкривається саме */}
+        {result === true ? <div className="min-h-[52px] flex items-center"><AutoBar /></div> : (
+          <button ref={nextRef} type="submit" disabled={result === null && !typed.trim()}
+            className="w-full min-h-[52px] rounded-2xl bg-primary text-primary-foreground text-sm font-medium disabled:opacity-40 active:scale-[0.98] transition-all">
+            {result === null ? "Перевірити" : last ? "До підсумку" : "Далі →"}
+          </button>
+        )}
+      </form>
     </>
   );
 }

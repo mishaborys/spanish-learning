@@ -30,6 +30,10 @@ const SENTENCES_TAB: { id: Tab; label: string; emoji: string } =
 const CHOICE_TAB: { id: Tab; label: string; emoji: string } =
   { id: "sentences", label: "Вибір", emoji: "🎯" };
 
+/** Колода «впиши форму дієслова» — вкладка як у інших дієслівних тем. */
+const FILL_DECK_TAB: { id: Tab; label: string; emoji: string } =
+  { id: "sentences", label: "Вписати", emoji: "⌨️" };
+
 const VERB_RE = /^.+(ar|er|ir)$/i;
 
 type Props = {
@@ -56,7 +60,7 @@ export function TopicTabs({ grammarText, words, fillWords, quizSentences, conjug
   // Тема без слів (лише урок із граматикою): жодних порожніх карток і тесту
   const tabs = conjugation
     ? [BASE_TABS[0], CONJ_TAB]
-    : sentenceDeck ? [BASE_TABS[0], sentenceDeck.kind === "choice" ? CHOICE_TAB : SENTENCES_TAB]
+    : sentenceDeck ? [BASE_TABS[0], sentenceDeck.kind === "choice" ? CHOICE_TAB : sentenceDeck.kind === "fill" ? FILL_DECK_TAB : SENTENCES_TAB]
     : words.length === 0 ? [BASE_TABS[0]]
     : isVerbTopic ? [...BASE_TABS, FILL_TAB] : BASE_TABS;
 

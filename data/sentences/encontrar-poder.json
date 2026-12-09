@@ -1,0 +1,480 @@
+{
+  "id": "encontrar-poder",
+  "kind": "fill",
+  "title": "encontrar і poder — вписати форму",
+  "intro": "Впиши дієслово в потрібній формі: encontrar або poder.",
+  "rules": {
+    "encontrar": "encontrar — знаходити (o → ue)",
+    "poder": "poder — могти (o → ue)"
+  },
+  "sentences": [
+    {
+      "id": "f01",
+      "blank": "Yo ___ buenos precios en esta tienda.",
+      "es": "Yo encuentro buenos precios en esta tienda.",
+      "uk": "Я знаходжу добрі ціни в цьому магазині.",
+      "answer": "encuentro",
+      "hint": "encontrar",
+      "person": "yo",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · yo → encuentro: o → ue"
+    },
+    {
+      "id": "f02",
+      "blank": "Yo no ___ mis llaves.",
+      "es": "Yo no encuentro mis llaves.",
+      "uk": "Я не знаходжу свої ключі.",
+      "answer": "encuentro",
+      "hint": "encontrar",
+      "person": "yo",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · yo → encuentro: o → ue"
+    },
+    {
+      "id": "f03",
+      "blank": "Yo ___ un restaurante bueno cerca de casa.",
+      "es": "Yo encuentro un restaurante bueno cerca de casa.",
+      "uk": "Я знаходжу гарний ресторан біля дому.",
+      "answer": "encuentro",
+      "hint": "encontrar",
+      "person": "yo",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · yo → encuentro: o → ue"
+    },
+    {
+      "id": "f04",
+      "blank": "¿Tú ___ la talla correcta?",
+      "es": "¿Tú encuentras la talla correcta?",
+      "uk": "Ти знаходиш правильний розмір?",
+      "answer": "encuentras",
+      "hint": "encontrar",
+      "person": "tu",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · tú → encuentras: o → ue"
+    },
+    {
+      "id": "f05",
+      "blank": "Tú ___ ropa barata en internet.",
+      "es": "Tú encuentras ropa barata en internet.",
+      "uk": "Ти знаходиш дешевий одяг в інтернеті.",
+      "answer": "encuentras",
+      "hint": "encontrar",
+      "person": "tu",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · tú → encuentras: o → ue"
+    },
+    {
+      "id": "f06",
+      "blank": "¿Dónde ___ tú los mejores precios?",
+      "es": "¿Dónde encuentras tú los mejores precios?",
+      "uk": "Де ти знаходиш найкращі ціни?",
+      "answer": "encuentras",
+      "hint": "encontrar",
+      "person": "tu",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · tú → encuentras: o → ue"
+    },
+    {
+      "id": "f07",
+      "blank": "Ella ___ una camiseta muy bonita.",
+      "es": "Ella encuentra una camiseta muy bonita.",
+      "uk": "Вона знаходить дуже гарну футболку.",
+      "answer": "encuentra",
+      "hint": "encontrar",
+      "person": "el",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · él / ella / usted → encuentra: o → ue"
+    },
+    {
+      "id": "f08",
+      "blank": "Él no ___ su móvil.",
+      "es": "Él no encuentra su móvil.",
+      "uk": "Він не знаходить свій телефон.",
+      "answer": "encuentra",
+      "hint": "encontrar",
+      "person": "el",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · él / ella / usted → encuentra: o → ue"
+    },
+    {
+      "id": "f09",
+      "blank": "Marta ___ buenos precios en internet.",
+      "es": "Marta encuentra buenos precios en internet.",
+      "uk": "Марта знаходить добрі ціни в інтернеті.",
+      "answer": "encuentra",
+      "hint": "encontrar",
+      "person": "el",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · él / ella / usted → encuentra: o → ue"
+    },
+    {
+      "id": "f10",
+      "blank": "Nosotros ___ un hotel barato.",
+      "es": "Nosotros encontramos un hotel barato.",
+      "uk": "Ми знаходимо дешевий готель.",
+      "answer": "encontramos",
+      "hint": "encontrar",
+      "person": "nosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · nosotros/as → encontramos: корінь не змінюється"
+    },
+    {
+      "id": "f11",
+      "blank": "Nosotros no ___ la calle.",
+      "es": "Nosotros no encontramos la calle.",
+      "uk": "Ми не знаходимо вулицю.",
+      "answer": "encontramos",
+      "hint": "encontrar",
+      "person": "nosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · nosotros/as → encontramos: корінь не змінюється"
+    },
+    {
+      "id": "f12",
+      "blank": "Nosotros ___ ropa de calidad en esta tienda.",
+      "es": "Nosotros encontramos ropa de calidad en esta tienda.",
+      "uk": "Ми знаходимо якісний одяг у цьому магазині.",
+      "answer": "encontramos",
+      "hint": "encontrar",
+      "person": "nosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · nosotros/as → encontramos: корінь не змінюється"
+    },
+    {
+      "id": "f13",
+      "blank": "¿Vosotros ___ la estación?",
+      "es": "¿Vosotros encontráis la estación?",
+      "uk": "Ви знаходите станцію?",
+      "answer": "encontráis",
+      "hint": "encontrar",
+      "person": "vosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · vosotros/as → encontráis: корінь не змінюється"
+    },
+    {
+      "id": "f14",
+      "blank": "Vosotros ___ las respuestas en el libro.",
+      "es": "Vosotros encontráis las respuestas en el libro.",
+      "uk": "Ви знаходите відповіді в книзі.",
+      "answer": "encontráis",
+      "hint": "encontrar",
+      "person": "vosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · vosotros/as → encontráis: корінь не змінюється"
+    },
+    {
+      "id": "f15",
+      "blank": "¿Dónde ___ vosotros los zapatos baratos?",
+      "es": "¿Dónde encontráis vosotros los zapatos baratos?",
+      "uk": "Де ви знаходите дешеве взуття?",
+      "answer": "encontráis",
+      "hint": "encontrar",
+      "person": "vosotros",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · vosotros/as → encontráis: корінь не змінюється"
+    },
+    {
+      "id": "f16",
+      "blank": "Ellos ___ muchos libros en la biblioteca.",
+      "es": "Ellos encuentran muchos libros en la biblioteca.",
+      "uk": "Вони знаходять багато книг у бібліотеці.",
+      "answer": "encuentran",
+      "hint": "encontrar",
+      "person": "ellos",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · ellos/ellas / ustedes → encuentran: o → ue"
+    },
+    {
+      "id": "f17",
+      "blank": "Mis amigos ___ trabajo en Madrid.",
+      "es": "Mis amigos encuentran trabajo en Madrid.",
+      "uk": "Мої друзі знаходять роботу в Мадриді.",
+      "answer": "encuentran",
+      "hint": "encontrar",
+      "person": "ellos",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · ellos/ellas / ustedes → encuentran: o → ue"
+    },
+    {
+      "id": "f18",
+      "blank": "Ellas ___ la tienda sin problema.",
+      "es": "Ellas encuentran la tienda sin problema.",
+      "uk": "Вони без проблем знаходять магазин.",
+      "answer": "encuentran",
+      "hint": "encontrar",
+      "person": "ellos",
+      "tags": [
+        "encontrar"
+      ],
+      "note": "encontrar · ellos/ellas / ustedes → encuentran: o → ue"
+    },
+    {
+      "id": "f19",
+      "blank": "Yo ___ ir el jueves por la tarde.",
+      "es": "Yo puedo ir el jueves por la tarde.",
+      "uk": "Я можу піти в четвер по обіді.",
+      "answer": "puedo",
+      "hint": "poder",
+      "person": "yo",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · yo → puedo: o → ue"
+    },
+    {
+      "id": "f20",
+      "blank": "Yo no ___ hablar ahora.",
+      "es": "Yo no puedo hablar ahora.",
+      "uk": "Я не можу зараз говорити.",
+      "answer": "puedo",
+      "hint": "poder",
+      "person": "yo",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · yo → puedo: o → ue"
+    },
+    {
+      "id": "f21",
+      "blank": "Yo ___ comprar online desde casa.",
+      "es": "Yo puedo comprar online desde casa.",
+      "uk": "Я можу купувати онлайн із дому.",
+      "answer": "puedo",
+      "hint": "poder",
+      "person": "yo",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · yo → puedo: o → ue"
+    },
+    {
+      "id": "f22",
+      "blank": "¿Tú ___ el viernes?",
+      "es": "¿Tú puedes el viernes?",
+      "uk": "Ти можеш у п'ятницю?",
+      "answer": "puedes",
+      "hint": "poder",
+      "person": "tu",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · tú → puedes: o → ue"
+    },
+    {
+      "id": "f23",
+      "blank": "¿___ tú ayudarme?",
+      "es": "¿puedes tú ayudarme?",
+      "uk": "Ти можеш мені допомогти?",
+      "answer": "puedes",
+      "hint": "poder",
+      "person": "tu",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · tú → puedes: o → ue"
+    },
+    {
+      "id": "f24",
+      "blank": "Tú ___ dormir hasta tarde los domingos.",
+      "es": "Tú puedes dormir hasta tarde los domingos.",
+      "uk": "Ти можеш спати допізна по неділях.",
+      "answer": "puedes",
+      "hint": "poder",
+      "person": "tu",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · tú → puedes: o → ue"
+    },
+    {
+      "id": "f25",
+      "blank": "Ella no ___ salir hoy.",
+      "es": "Ella no puede salir hoy.",
+      "uk": "Вона не може сьогодні виходити.",
+      "answer": "puede",
+      "hint": "poder",
+      "person": "el",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · él / ella / usted → puede: o → ue"
+    },
+    {
+      "id": "f26",
+      "blank": "Él ___ cocinar para todos.",
+      "es": "Él puede cocinar para todos.",
+      "uk": "Він може готувати для всіх.",
+      "answer": "puede",
+      "hint": "poder",
+      "person": "el",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · él / ella / usted → puede: o → ue"
+    },
+    {
+      "id": "f27",
+      "blank": "Mi padre ___ trabajar desde casa.",
+      "es": "Mi padre puede trabajar desde casa.",
+      "uk": "Мій батько може працювати з дому.",
+      "answer": "puede",
+      "hint": "poder",
+      "person": "el",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · él / ella / usted → puede: o → ue"
+    },
+    {
+      "id": "f28",
+      "blank": "Nosotros ___ encontrar un hotel barato.",
+      "es": "Nosotros podemos encontrar un hotel barato.",
+      "uk": "Ми можемо знайти дешевий готель.",
+      "answer": "podemos",
+      "hint": "poder",
+      "person": "nosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · nosotros/as → podemos: корінь не змінюється"
+    },
+    {
+      "id": "f29",
+      "blank": "Nosotros no ___ comprar tanto.",
+      "es": "Nosotros no podemos comprar tanto.",
+      "uk": "Ми не можемо купувати так багато.",
+      "answer": "podemos",
+      "hint": "poder",
+      "person": "nosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · nosotros/as → podemos: корінь не змінюється"
+    },
+    {
+      "id": "f30",
+      "blank": "¿___ nosotros ver la película en casa?",
+      "es": "¿podemos nosotros ver la película en casa?",
+      "uk": "Чи можемо ми подивитися фільм удома?",
+      "answer": "podemos",
+      "hint": "poder",
+      "person": "nosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · nosotros/as → podemos: корінь не змінюється"
+    },
+    {
+      "id": "f31",
+      "blank": "¿Vosotros ___ ir al cine el sábado?",
+      "es": "¿Vosotros podéis ir al cine el sábado?",
+      "uk": "Ви можете піти в кіно в суботу?",
+      "answer": "podéis",
+      "hint": "poder",
+      "person": "vosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · vosotros/as → podéis: корінь не змінюється"
+    },
+    {
+      "id": "f32",
+      "blank": "Vosotros no ___ pagar tanto.",
+      "es": "Vosotros no podéis pagar tanto.",
+      "uk": "Ви не можете платити так багато.",
+      "answer": "podéis",
+      "hint": "poder",
+      "person": "vosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · vosotros/as → podéis: корінь не змінюється"
+    },
+    {
+      "id": "f33",
+      "blank": "Vosotros ___ practicar español con nosotros.",
+      "es": "Vosotros podéis practicar español con nosotros.",
+      "uk": "Ви можете практикувати іспанську з нами.",
+      "answer": "podéis",
+      "hint": "poder",
+      "person": "vosotros",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · vosotros/as → podéis: корінь не змінюється"
+    },
+    {
+      "id": "f34",
+      "blank": "Ellos no ___ salir porque trabajan.",
+      "es": "Ellos no pueden salir porque trabajan.",
+      "uk": "Вони не можуть вийти, бо працюють.",
+      "answer": "pueden",
+      "hint": "poder",
+      "person": "ellos",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · ellos/ellas / ustedes → pueden: o → ue"
+    },
+    {
+      "id": "f35",
+      "blank": "Mis amigos ___ viajar el próximo fin de semana.",
+      "es": "Mis amigos pueden viajar el próximo fin de semana.",
+      "uk": "Мої друзі можуть поїхати наступних вихідних.",
+      "answer": "pueden",
+      "hint": "poder",
+      "person": "ellos",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · ellos/ellas / ustedes → pueden: o → ue"
+    },
+    {
+      "id": "f36",
+      "blank": "¿Ustedes ___ esperar un momento?",
+      "es": "¿Ustedes pueden esperar un momento?",
+      "uk": "Ви можете трохи зачекати?",
+      "answer": "pueden",
+      "hint": "poder",
+      "person": "ellos",
+      "tags": [
+        "poder"
+      ],
+      "note": "poder · ellos/ellas / ustedes → pueden: o → ue"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkOrder, chipsOf, shuffledChips } from "@/lib/conjugation/core";
+import { checkForm, checkOrder, chipsOf, shuffledChips } from "@/lib/conjugation/core";
 import { loadVocabularySet } from "@/lib/vocabulary";
 import {
   buildSentenceSession, isSentenceSessionFinished, parseSentenceAnswers, RULE_LABEL, restoreSentenceSession,
@@ -172,4 +172,59 @@ test("відповіді від клієнта: некоректні відхи�
   assert.equal(parseSentenceAnswers([{ id: "s05", correct: "yes" }], deck), null);
   assert.equal(parseSentenceAnswers([ok, null], deck), null);
   assert.equal(parseSentenceAnswers(Array(201).fill(ok), deck), null);
+});
+
+// ─── Колода «впиши форму» (encontrar, poder) ──────────────────────────────────
+
+const fill = loadSentenceDeck("encontrar-poder")!;
+const FORMS: Record<string, Record<string, string>> = {
+  encontrar: { yo: "encuentro", tu: "encuentras", el: "encuentra", nosotros: "encontramos", vosotros: "encontráis", ellos: "encuentran" },
+  poder: { yo: "puedo", tu: "puedes", el: "puede", nosotros: "podemos", vosotros: "podéis", ellos: "pueden" },
+};
+
+test("колода «encontrar і poder» — впиши форму, підключена до своєї теми", () => {
+  assert.equal(fill.kind, "fill");
+  assert.equal(sentenceDeckForTopic("encontrar-poder")?.id, "encontrar-poder");
+  assert.equal(new Set(fill.sentences.map(s => s.id)).size, fill.sentences.length);
+  assert.ok(fill.sentences.length >= 30);
+});
+
+test("у кожному питанні один пропуск, правильна форма відповідає дієслову й особі, es — повне речення", () => {
+  for (const s of fill.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.equal(s.answer, FORMS[s.hint!]?.[s.person!], `${s.id}: ${s.hint} + ${s.person} → ${FORMS[s.hint!]?.[s.person!]}, а в даних ${s.answer}`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    assert.ok(s.tags?.includes(s.hint!), `${s.id}: правило має називати дієслово`);
+    for (const t of s.tags ?? []) assert.ok(fill.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+});
+
+test("кожна пара «дієслово + особа» тренується щонайменше тричі, а підмет у реченні відповідає особі", () => {
+  for (const verb of Object.keys(FORMS)) for (const person of Object.keys(FORMS[verb])) {
+    const n = fill.sentences.filter(s => s.hint === verb && s.person === person).length;
+    assert.ok(n >= 3, `${verb} ${person}: лише ${n}`);
+  }
+  // у реченні підмет відповідає особі (хоча б за займенником, коли він є)
+  const subject: Record<string, RegExp> = { yo: /\byo\b/i, tu: /tú/i, nosotros: /nosotros/i, vosotros: /vosotros/i };
+  for (const s of fill.sentences.filter(x => subject[x.person!])) assert.match(s.blank!, subject[s.person!], `${s.id}: підмет не відповідає особі ${s.person}`);
+});
+
+test("перевірка вписаного: наголос і регістр не важливі, літери — точно", () => {
+  const pair = fill.sentences.find(s => s.answer === "encontráis")!;
+  assert.ok(checkForm("encontrais", pair.answer!));
+  assert.ok(checkForm("  ENCONTRÁIS ", pair.answer!));
+  assert.ok(!checkForm("encuentráis", pair.answer!), "корінь не змінюється в vosotros");
+  assert.ok(!checkForm("encontrar", pair.answer!));
+  const puedo = fill.sentences.find(s => s.answer === "puedo")!;
+  assert.ok(!checkForm("podo", puedo.answer!) && !checkForm("poedo", puedo.answer!));
+});
+
+test("сесія й прогрес працюють і для колоди «впиши форму»", () => {
+  const s = buildSentenceSession(fill);
+  assert.equal(s.ids.length, 10);
+  assert.ok(s.ids.every(id => fill.sentences.some(x => x.id === id)));
+  assert.deepEqual(parseSentenceAnswers([{ id: "f01", correct: true }], fill), [{ id: "f01", correct: true }]);
+  assert.equal(parseSentenceAnswers([{ id: "c01", correct: true }], fill), null);
+  assert.equal(sentenceProgress(new Set(["f01"]), fill).total, fill.sentences.length);
 });

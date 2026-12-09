@@ -28,16 +28,22 @@ export type DeckSentence = Sentence & {
   answer?: string;
   /** Коротке пояснення, чому саме так (показуємо після відповіді). */
   note?: string;
+  // Лише для колод `kind: "fill"` («впиши форму дієслова»): `blank` з пропуском, `answer` — правильна форма
+  /** Інфінітив у дужках після речення: яке дієслово відмінювати. */
+  hint?: string;
+  /** Особа підмета (yo, tu, el, nosotros, vosotros, ellos). */
+  person?: string;
 };
 
 /**
  * Колода вправи «Речення»: `order` (за замовчуванням) — скласти речення зі слів;
- * `choice` — обрати слово в пропуску (`blank`, `options`, `answer`).
+ * `choice` — обрати слово в пропуску (`blank`, `options`, `answer`);
+ * `fill` — вписати форму дієслова в пропуск (`blank`, `answer`, `hint`).
  */
 export type SentenceDeck = {
   id: string;
   title: string;
-  kind?: "order" | "choice";
+  kind?: "order" | "choice" | "fill";
   /** Підпис на початковому екрані вправи. */
   intro?: string;
   /** Підписи правил для `tags` цієї колоди. */

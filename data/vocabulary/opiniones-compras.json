@@ -1,0 +1,162 @@
+{
+  "id": "opiniones-compras",
+  "title": "Opiniones y compras — слова з уроку",
+  "description": "Слова з уроку про думки й покупки: якість, ціна, розмір, порівняння та дієслова для розмови",
+  "added_at": "2026-12-09T11:29:00+02:00",
+  "groups": [
+    {
+      "id": "palabras",
+      "title": "Слова з завдань",
+      "emoji": "🛍️",
+      "words": [
+        {
+          "spanish": "adecuado/a",
+          "pronunciation": "адекуАдо",
+          "ukrainian": "відповідний, належний",
+          "part_of_speech": "adjective",
+          "emoji": "✅",
+          "sound_association": "«адекуадо» → АДЕКВАТНИЙ — те саме слово, що українське: відповідний",
+          "example_es": "Completa las frases con la expresión adecuada.",
+          "example_uk": "Доповни речення відповідним виразом."
+        },
+        {
+          "spanish": "la estación (del año)",
+          "pronunciation": "естасьйОН (дель Аньо)",
+          "ukrainian": "пора року",
+          "part_of_speech": "noun",
+          "emoji": "🍂",
+          "sound_association": "«естасьйон» → СТАНЦІЯ — те саме слово, що в la estación de metro; «del año» — «станція року»: пора року",
+          "example_es": "Para mí, el verano es la mejor estación.",
+          "example_uk": "Для мене літо — найкраща пора року."
+        },
+        {
+          "spanish": "desde",
+          "pronunciation": "дЕсде",
+          "ukrainian": "з, від (звідки)",
+          "part_of_speech": "preposition",
+          "emoji": "🏠",
+          "sound_association": "«десде» → «ДЕСЬ ДЕ» — звідкись, з якогось місця: з, від",
+          "example_es": "Puede comprar desde casa.",
+          "example_uk": "Може купувати з дому."
+        },
+        {
+          "spanish": "la calidad",
+          "pronunciation": "калідАд",
+          "ukrainian": "якість",
+          "part_of_speech": "noun",
+          "emoji": "🏅",
+          "sound_association": "«калідад» ≈ QUALITY (англ.) — звучить майже так само: якість",
+          "example_es": "Es importante comprobar la calidad.",
+          "example_uk": "Важливо перевіряти якість."
+        },
+        {
+          "spanish": "la talla",
+          "pronunciation": "тАйя",
+          "ukrainian": "розмір (одягу)",
+          "part_of_speech": "noun",
+          "emoji": "👕",
+          "sound_association": "«талья» → ТАЛІЯ — розмір одягу міряють по талії",
+          "example_es": "La ropa no tiene la talla correcta.",
+          "example_uk": "В одягу немає потрібного розміру."
+        },
+        {
+          "spanish": "tanto",
+          "pronunciation": "тАнто",
+          "ukrainian": "стільки, так багато",
+          "part_of_speech": "adverb",
+          "emoji": "➕",
+          "sound_association": "«танто» → «ТА НУ ТО!» — вигук «та це ж скільки!»: стільки, так багато",
+          "example_es": "No quiero pagar tanto.",
+          "example_uk": "Не хочу платити так багато."
+        },
+        {
+          "spanish": "ligero/a",
+          "pronunciation": "ліхЕро",
+          "ukrainian": "легкий (за вагою)",
+          "part_of_speech": "adjective",
+          "emoji": "🪶",
+          "sound_association": "«ліхеро» ≈ «ЛЕГКО» — початок звучить подібно: легкий; не плутай з fácil («легкий» у значенні «простий»)",
+          "example_es": "Esta maleta es muy ligera.",
+          "example_uk": "Ця валіза дуже легка."
+        },
+        {
+          "spanish": "mejor",
+          "pronunciation": "мехОр",
+          "ukrainian": "кращий, краще",
+          "part_of_speech": "adjective",
+          "emoji": "👍",
+          "sound_association": "«мехор» → МАЖОР — мажор звучить світліше, краще: кращий",
+          "example_es": "Creo que el tren es mejor que el autobús.",
+          "example_uk": "Вважаю, що поїзд кращий за автобус."
+        },
+        {
+          "spanish": "peor",
+          "pronunciation": "пеОр",
+          "ukrainian": "гірший, гірше",
+          "part_of_speech": "adjective",
+          "emoji": "👎",
+          "sound_association": "«пеор» → ПЕСИМІСТ — песиміст бачить усе гірше: гірший",
+          "example_es": "Esta película es peor que la otra.",
+          "example_uk": "Цей фільм гірший за той."
+        },
+        {
+          "spanish": "el precio",
+          "pronunciation": "прЕсьо",
+          "ukrainian": "ціна",
+          "part_of_speech": "noun",
+          "emoji": "🏷️",
+          "sound_association": "«пресьо» ≈ PRICE (англ.) — те саме слово: ціна",
+          "example_es": "Es importante comparar los precios.",
+          "example_uk": "Важливо порівнювати ціни."
+        }
+      ]
+    },
+    {
+      "id": "verbos",
+      "title": "Дієслова",
+      "emoji": "🔄",
+      "words": [
+        {
+          "spanish": "comprobar",
+          "pronunciation": "компробАр",
+          "ukrainian": "перевіряти",
+          "part_of_speech": "verb",
+          "emoji": "🔍",
+          "sound_association": "«компробар» → ПРОБА — проба якості, як у probar: перевіряти. Корінь o → ue: compruebo",
+          "example_es": "Quiero comprobar la calidad.",
+          "example_uk": "Хочу перевірити якість."
+        },
+        {
+          "spanish": "encontrar",
+          "pronunciation": "енконтрАр",
+          "ukrainian": "знаходити",
+          "part_of_speech": "verb",
+          "emoji": "🔎",
+          "sound_association": "«енконтрар» → КОНТРА — наткнувся навпроти й знайшов: знаходити (від encontrarse — зустрічатися). Корінь o → ue: encuentro",
+          "example_es": "Muchas veces encuentra buenos precios.",
+          "example_uk": "Часто знаходить добрі ціни."
+        },
+        {
+          "spanish": "opinar",
+          "pronunciation": "опінАр",
+          "ukrainian": "мати думку, думати",
+          "part_of_speech": "verb",
+          "emoji": "💭",
+          "sound_association": "«опінар» → ОПІНІЯ — те саме коріння: мати думку",
+          "example_es": "¿Qué opinas?",
+          "example_uk": "Що ти думаєш?"
+        },
+        {
+          "spanish": "comparar",
+          "pronunciation": "компарАр",
+          "ukrainian": "порівнювати",
+          "part_of_speech": "verb",
+          "emoji": "⚖️",
+          "sound_association": "«компарар» → КОМПАРАТИВ — ступінь порівняння: порівнювати",
+          "example_es": "Compara los precios antes de comprar.",
+          "example_uk": "Порівнюй ціни, перш ніж купувати."
+        }
+      ]
+    }
+  ]
+}
