@@ -1,0 +1,591 @@
+{
+  "id": "emociones-y-sentimientos",
+  "kind": "choice",
+  "title": "ser, estar, sentirse, tener, ponerse — вибір дієслова",
+  "intro": "Обери дієслово, яке підходить: ser, estar, sentirse, tener чи ponerse.",
+  "rules": {
+    "ser": "ser + прикметник — яка людина взагалі",
+    "estar": "estar + прикметник — стан зараз, сьогодні",
+    "sentirse": "sentirse + прикметник — як я сам це відчуваю",
+    "tener": "tener + іменник — tener miedo",
+    "ponerse": "ponerse + прикметник — стаю таким, коли…"
+  },
+  "sentences": [
+    {
+      "id": "e01",
+      "blank": "Normalmente yo ___ una persona tranquila.",
+      "es": "Normalmente yo soy una persona tranquila.",
+      "uk": "Зазвичай я спокійна людина.",
+      "options": [
+        "soy",
+        "estoy",
+        "me siento"
+      ],
+      "answer": "soy",
+      "tags": [
+        "ser"
+      ],
+      "note": "normalmente — це про характер → ser"
+    },
+    {
+      "id": "e02",
+      "blank": "Ana ___ una persona muy alegre.",
+      "es": "Ana es una persona muy alegre.",
+      "uk": "Ана дуже життєрадісна людина.",
+      "options": [
+        "es",
+        "está",
+        "se pone"
+      ],
+      "answer": "es",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі, характер → ser"
+    },
+    {
+      "id": "e03",
+      "blank": "Carlos siempre ___ muy nervioso.",
+      "es": "Carlos siempre es muy nervioso.",
+      "uk": "Карлос завжди дуже нервовий.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": "es",
+      "tags": [
+        "ser"
+      ],
+      "note": "siempre — постійна риса → ser"
+    },
+    {
+      "id": "e04",
+      "blank": "Mi hermano ___ una persona muy tranquila.",
+      "es": "Mi hermano es una persona muy tranquila.",
+      "uk": "Мій брат дуже спокійна людина.",
+      "options": [
+        "es",
+        "está",
+        "se pone"
+      ],
+      "answer": "es",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі, характер → ser"
+    },
+    {
+      "id": "e05",
+      "blank": "Tú ___ una persona muy alegre.",
+      "es": "Tú eres una persona muy alegre.",
+      "uk": "Ти дуже життєрадісна людина.",
+      "options": [
+        "eres",
+        "estás",
+        "te sientes"
+      ],
+      "answer": "eres",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі, характер → ser"
+    },
+    {
+      "id": "e06",
+      "blank": "Nosotros ___ personas alegres.",
+      "es": "Nosotros somos personas alegres.",
+      "uk": "Ми життєрадісні люди.",
+      "options": [
+        "somos",
+        "estamos",
+        "nos ponemos"
+      ],
+      "answer": "somos",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі, характер → ser"
+    },
+    {
+      "id": "e07",
+      "blank": "Mis padres ___ personas muy tranquilas.",
+      "es": "Mis padres son personas muy tranquilas.",
+      "uk": "Мої батьки дуже спокійні люди.",
+      "options": [
+        "son",
+        "están",
+        "tienen"
+      ],
+      "answer": "son",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі, характер → ser"
+    },
+    {
+      "id": "e08",
+      "blank": "Hoy yo ___ nerviosa; tengo una entrevista.",
+      "es": "Hoy yo estoy nerviosa; tengo una entrevista.",
+      "uk": "Сьогодні я нервую: у мене співбесіда.",
+      "options": [
+        "soy",
+        "estoy",
+        "tengo"
+      ],
+      "answer": "estoy",
+      "tags": [
+        "estar"
+      ],
+      "note": "hoy — стан сьогодні → estar"
+    },
+    {
+      "id": "e09",
+      "blank": "Ahora María ___ triste.",
+      "es": "Ahora María está triste.",
+      "uk": "Зараз Марія сумна.",
+      "options": [
+        "es",
+        "está",
+        "se pone"
+      ],
+      "answer": "está",
+      "tags": [
+        "estar"
+      ],
+      "note": "ahora — стан у цей момент → estar"
+    },
+    {
+      "id": "e10",
+      "blank": "Hoy mi hermana ___ cansada.",
+      "es": "Hoy mi hermana está cansada.",
+      "uk": "Сьогодні моя сестра втомлена.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": "está",
+      "tags": [
+        "estar"
+      ],
+      "note": "hoy — стан сьогодні → estar"
+    },
+    {
+      "id": "e11",
+      "blank": "¿Tú ___ contento hoy?",
+      "es": "¿Tú estás contento hoy?",
+      "uk": "Ти сьогодні задоволений?",
+      "options": [
+        "eres",
+        "estás",
+        "tienes"
+      ],
+      "answer": "estás",
+      "tags": [
+        "estar"
+      ],
+      "note": "hoy — стан сьогодні → estar"
+    },
+    {
+      "id": "e12",
+      "blank": "Ahora nosotros ___ más tranquilos.",
+      "es": "Ahora nosotros estamos más tranquilos.",
+      "uk": "Тепер ми спокійніші.",
+      "options": [
+        "somos",
+        "estamos",
+        "tenemos"
+      ],
+      "answer": "estamos",
+      "tags": [
+        "estar"
+      ],
+      "note": "ahora — стан у цей момент → estar"
+    },
+    {
+      "id": "e13",
+      "blank": "Vosotros ___ muy cansados hoy.",
+      "es": "Vosotros estáis muy cansados hoy.",
+      "uk": "Ви сьогодні дуже втомлені.",
+      "options": [
+        "sois",
+        "estáis",
+        "tenéis"
+      ],
+      "answer": "estáis",
+      "tags": [
+        "estar"
+      ],
+      "note": "hoy — стан сьогодні → estar"
+    },
+    {
+      "id": "e14",
+      "blank": "Hoy mis amigos ___ enfadados.",
+      "es": "Hoy mis amigos están enfadados.",
+      "uk": "Сьогодні мої друзі розсерджені.",
+      "options": [
+        "son",
+        "están",
+        "tienen"
+      ],
+      "answer": "están",
+      "tags": [
+        "estar"
+      ],
+      "note": "hoy — стан сьогодні → estar"
+    },
+    {
+      "id": "e15",
+      "blank": "¿Cómo te sientes hoy? — ___ muy feliz.",
+      "es": "¿Cómo te sientes hoy? — Me siento muy feliz.",
+      "uk": "Як ти себе почуваєш сьогодні? — Я почуваюся дуже щасливим.",
+      "options": [
+        "Soy",
+        "Me siento",
+        "Tengo"
+      ],
+      "answer": "Me siento",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e16",
+      "blank": "¿Cómo ___ tú hoy? — Me siento un poco triste.",
+      "es": "¿Cómo te sientes tú hoy? — Me siento un poco triste.",
+      "uk": "Як ти себе почуваєш сьогодні? — Я почуваюся трохи сумно.",
+      "options": [
+        "eres",
+        "te sientes",
+        "tienes"
+      ],
+      "answer": "te sientes",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e17",
+      "blank": "¿Cómo se siente Laura? — Laura ___ insegura.",
+      "es": "¿Cómo se siente Laura? — Laura se siente insegura.",
+      "uk": "Як почувається Лаура? — Лаура почувається невпевнено.",
+      "options": [
+        "es",
+        "se siente",
+        "tiene"
+      ],
+      "answer": "se siente",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e18",
+      "blank": "¿Cómo os sentís? — Nosotros ___ muy tranquilos.",
+      "es": "¿Cómo os sentís? — Nosotros nos sentimos muy tranquilos.",
+      "uk": "Як ви себе почуваєте? — Ми почуваємося дуже спокійно.",
+      "options": [
+        "somos",
+        "nos sentimos",
+        "tenemos"
+      ],
+      "answer": "nos sentimos",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e19",
+      "blank": "¿Cómo ___ ellos? — Ellos se sienten felices.",
+      "es": "¿Cómo se sienten ellos? — Ellos se sienten felices.",
+      "uk": "Як вони себе почувають? — Вони почуваються щасливими.",
+      "options": [
+        "son",
+        "se sienten",
+        "tienen"
+      ],
+      "answer": "se sienten",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e20",
+      "blank": "Después de hablar con ella, yo ___ mejor.",
+      "es": "Después de hablar con ella, yo me siento mejor.",
+      "uk": "Після розмови з нею я почуваюся краще.",
+      "options": [
+        "soy",
+        "me siento",
+        "tengo"
+      ],
+      "answer": "me siento",
+      "tags": [
+        "sentirse"
+      ],
+      "note": "особисте відчуття, відповідь на «як ти себе почуваєш?» → sentirse"
+    },
+    {
+      "id": "e21",
+      "blank": "Yo ___ miedo de hablar mal.",
+      "es": "Yo tengo miedo de hablar mal.",
+      "uk": "Я боюся говорити погано.",
+      "options": [
+        "soy",
+        "estoy",
+        "tengo"
+      ],
+      "answer": "tengo",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    },
+    {
+      "id": "e22",
+      "blank": "Laura ___ miedo de hablar en público.",
+      "es": "Laura tiene miedo de hablar en público.",
+      "uk": "Лаура боїться виступати прилюдно.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": "tiene",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    },
+    {
+      "id": "e23",
+      "blank": "¿Tú ___ miedo de los perros?",
+      "es": "¿Tú tienes miedo de los perros?",
+      "uk": "Ти боїшся собак?",
+      "options": [
+        "eres",
+        "estás",
+        "tienes"
+      ],
+      "answer": "tienes",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    },
+    {
+      "id": "e24",
+      "blank": "Nosotros ___ miedo antes de un examen.",
+      "es": "Nosotros tenemos miedo antes de un examen.",
+      "uk": "Ми боїмося перед іспитом.",
+      "options": [
+        "somos",
+        "estamos",
+        "tenemos"
+      ],
+      "answer": "tenemos",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    },
+    {
+      "id": "e25",
+      "blank": "Mis amigos ___ miedo de las arañas.",
+      "es": "Mis amigos tienen miedo de las arañas.",
+      "uk": "Мої друзі бояться павуків.",
+      "options": [
+        "son",
+        "están",
+        "tienen"
+      ],
+      "answer": "tienen",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    },
+    {
+      "id": "e26",
+      "blank": "Cuando hablo en público, yo ___ nervioso.",
+      "es": "Cuando hablo en público, yo me pongo nervioso.",
+      "uk": "Коли я виступаю прилюдно, я починаю нервувати.",
+      "options": [
+        "soy",
+        "me pongo",
+        "tengo"
+      ],
+      "answer": "me pongo",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e27",
+      "blank": "Mi hermano ___ muy contento cuando recibe una buena noticia.",
+      "es": "Mi hermano se pone muy contento cuando recibe una buena noticia.",
+      "uk": "Мій брат дуже радіє, коли отримує гарну новину.",
+      "options": [
+        "es",
+        "se pone",
+        "tiene"
+      ],
+      "answer": "se pone",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e28",
+      "blank": "¿Tú ___ triste cuando llueve?",
+      "es": "¿Tú te pones triste cuando llueve?",
+      "uk": "Ти сумуєш, коли йде дощ?",
+      "options": [
+        "eres",
+        "te pones",
+        "tienes"
+      ],
+      "answer": "te pones",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e29",
+      "blank": "Nosotros ___ felices cuando estamos con nuestros amigos.",
+      "es": "Nosotros nos ponemos felices cuando estamos con nuestros amigos.",
+      "uk": "Ми радіємо, коли ми з друзями.",
+      "options": [
+        "somos",
+        "nos ponemos",
+        "tenemos"
+      ],
+      "answer": "nos ponemos",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e30",
+      "blank": "Vosotros ___ nerviosos antes de los exámenes.",
+      "es": "Vosotros os ponéis nerviosos antes de los exámenes.",
+      "uk": "Ви нервуєте перед іспитами.",
+      "options": [
+        "sois",
+        "os ponéis",
+        "tenéis"
+      ],
+      "answer": "os ponéis",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e31",
+      "blank": "Ellos ___ enfadados cuando pierden.",
+      "es": "Ellos se ponen enfadados cuando pierden.",
+      "uk": "Вони стають злими, коли програють.",
+      "options": [
+        "son",
+        "se ponen",
+        "tienen"
+      ],
+      "answer": "se ponen",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e32",
+      "blank": "Antes de una entrevista yo ___ nerviosa.",
+      "es": "Antes de una entrevista yo me pongo nerviosa.",
+      "uk": "Перед співбесідою я починаю нервувати.",
+      "options": [
+        "soy",
+        "me pongo",
+        "tengo"
+      ],
+      "answer": "me pongo",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e33",
+      "blank": "Carlos ___ una persona muy nerviosa.",
+      "es": "Carlos es una persona muy nerviosa.",
+      "uk": "Карлос дуже нервова людина.",
+      "options": [
+        "es",
+        "está",
+        "se pone"
+      ],
+      "answer": "es",
+      "tags": [
+        "ser"
+      ],
+      "note": "яка людина взагалі → ser"
+    },
+    {
+      "id": "e34",
+      "blank": "Hoy Carlos ___ muy nervioso porque tiene un examen.",
+      "es": "Hoy Carlos está muy nervioso porque tiene un examen.",
+      "uk": "Сьогодні Карлос дуже нервує, бо в нього іспит.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": "está",
+      "tags": [
+        "estar"
+      ],
+      "note": "стан зараз, сьогодні → estar"
+    },
+    {
+      "id": "e35",
+      "blank": "Cuando tiene un examen, Carlos ___ nervioso.",
+      "es": "Cuando tiene un examen, Carlos se pone nervioso.",
+      "uk": "Коли в нього іспит, Карлос починає нервувати.",
+      "options": [
+        "es",
+        "se pone",
+        "tiene"
+      ],
+      "answer": "se pone",
+      "tags": [
+        "ponerse"
+      ],
+      "note": "емоція виникає в певній ситуації («коли…») → ponerse"
+    },
+    {
+      "id": "e36",
+      "blank": "Carlos ___ miedo de los exámenes.",
+      "es": "Carlos tiene miedo de los exámenes.",
+      "uk": "Карлос боїться іспитів.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": "tiene",
+      "tags": [
+        "tener"
+      ],
+      "note": "miedo — іменник, тому tener + miedo, а не ser / estar"
+    }
+  ]
+}

@@ -228,3 +228,50 @@ test("сесія й прогрес працюють і для колоди «в�
   assert.equal(parseSentenceAnswers([{ id: "c01", correct: true }], fill), null);
   assert.equal(sentenceProgress(new Set(["f01"]), fill).total, fill.sentences.length);
 });
+
+// ─── Колода «ser, estar, sentirse, tener, ponerse» ────────────────────────────
+
+const emo = loadSentenceDeck("emociones-y-sentimientos")!;
+
+test("колода емоцій — вибір дієслова, підключена до своєї теми", () => {
+  assert.equal(emo.kind, "choice");
+  assert.equal(sentenceDeckForTopic("emociones-y-sentimientos")?.id, "emociones-y-sentimientos");
+  assert.equal(new Set(emo.sentences.map(s => s.id)).size, emo.sentences.length);
+  assert.ok(emo.sentences.length >= 30);
+});
+
+test("емоції: один пропуск, відповідь серед варіантів, es = пропуск + відповідь, кожна конструкція тренується", () => {
+  for (const s of emo.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.ok(s.options!.includes(s.answer!), `${s.id}: відповіді немає серед варіантів`);
+    assert.equal(new Set(s.options).size, s.options!.length, `${s.id}: варіанти повторюються`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    for (const t of s.tags ?? []) assert.ok(emo.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+  for (const tag of ["ser", "estar", "sentirse", "tener", "ponerse"]) {
+    assert.ok(emo.sentences.filter(s => s.tags?.includes(tag)).length >= 5, `${tag}: замало питань`);
+  }
+});
+
+test("емоції: відповідь відповідає конструкції (ser/estar — форми цих дієслів, зворотні — з займенником, tener — з miedo)", () => {
+  const forms: Record<string, RegExp> = {
+    ser: /^(soy|eres|es|somos|sois|son)$/, estar: /^(estoy|estás|está|estamos|estáis|están)$/,
+    sentirse: /^(me siento|te sientes|se siente|nos sentimos|os sentís|se sienten)$/i,
+    tener: /^(tengo|tienes|tiene|tenemos|tenéis|tienen)$/, ponerse: /^(me pongo|te pones|se pone|nos ponemos|os ponéis|se ponen)$/,
+  };
+  for (const s of emo.sentences) {
+    const tag = s.tags![0];
+    assert.match(s.answer!, forms[tag], `${s.id}: ${s.answer} не форма ${tag}`);
+    if (tag === "tener") assert.match(s.blank!, /miedo/, `${s.id}: tener тренуємо на miedo`);
+  }
+});
+
+test("емоції: у питаннях sentirse немає варіанта estar, а в питаннях estar — sentirse (інакше обидва можливі)", () => {
+  for (const s of emo.sentences) {
+    const tag = s.tags![0];
+    const opts = s.options!.join("|");
+    if (tag === "sentirse") assert.doesNotMatch(opts, /\b(estoy|estás|está|estamos|estáis|están)\b/, `${s.id}`);
+    if (tag === "estar") assert.doesNotMatch(opts, /siento|sientes|siente|sentimos|sentís|sienten/, `${s.id}`);
+  }
+});

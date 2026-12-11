@@ -27,6 +27,15 @@ test("літери важливі: сусідня форма — помилка,
   assert.equal(normalizeForm("  Ü  ñ"), "u n");
 });
 
+test("зворотна форма пишеться з займенником: «me siento», а не «siento»", () => {
+  assert.ok(checkForm("me siento", "me siento"));
+  assert.ok(checkForm("  Me   Siento ", "me siento"), "зайві пробіли й регістр не важливі");
+  assert.ok(checkForm("os sentis", "os sentís"));
+  assert.ok(!checkForm("siento", "me siento"));
+  assert.ok(!checkForm("me sientes", "me siento"));
+  assert.ok(!checkForm("nos pongo", "nos ponemos"));
+});
+
 // ─── Речення ──────────────────────────────────────────────────────────────────
 
 test("слова речення — без розділових знаків і великої літери на початку", () => {
@@ -53,7 +62,7 @@ test("слова для складання перемішані й не лежа
 
 // ─── Сесія ────────────────────────────────────────────────────────────────────
 
-test("сесія — 10 різних дієслів із усіх 40, особа з шести", () => {
+test("сесія — 10 різних дієслів із усіх 42, особа з шести", () => {
   const items = buildSession(verbs);
   assert.equal(items.length, 10);
   assert.equal(new Set(items.map(i => i.verb)).size, 10);
@@ -84,11 +93,11 @@ test("з помилкою в формі чи реченні пара йде на
 
 // ─── Дані ─────────────────────────────────────────────────────────────────────
 
-test("40 дієслів: 22 правильних і 18 неправильних, без повторів", () => {
-  assert.equal(verbs.length, 40);
-  assert.equal(new Set(verbs.map(v => v.infinitive)).size, 40);
+test("42 дієслова: 22 правильних і 20 неправильних, без повторів", () => {
+  assert.equal(verbs.length, 42);
+  assert.equal(new Set(verbs.map(v => v.infinitive)).size, 42);
   assert.equal(verbs.filter(v => v.group === "regular").length, 22);
-  assert.equal(verbs.filter(v => v.group === "irregular").length, 18);
+  assert.equal(verbs.filter(v => v.group === "irregular").length, 20);
 });
 
 test("правильні дієслова відмінюються за таблицею закінчень", () => {
@@ -111,17 +120,26 @@ test("неправильні форми — як у підручнику", () =>
     soñar: "sueño sueñas sueña soñamos soñáis sueñan", decir: "digo dices dice decimos decís dicen",
     ir: "voy vas va vamos vais van", ser: "soy eres es somos sois son",
     estar: "estoy estás está estamos estáis están", tener: "tengo tienes tiene tenemos tenéis tienen",
+    // зворотні: форма пишеться разом із займенником
+    sentirse: "me siento|te sientes|se siente|nos sentimos|os sentís|se sienten",
+    ponerse: "me pongo|te pones|se pone|nos ponemos|os ponéis|se ponen",
   };
-  for (const [inf, forms] of Object.entries(expect)) assert.equal(PERSONS.map(p => byInf[inf].forms[p]).join(" "), forms, inf);
+  for (const [inf, forms] of Object.entries(expect)) {
+    const sep = forms.includes("|") ? "|" : " ";
+    assert.equal(PERSONS.map(p => byInf[inf].forms[p]).join(sep), forms, inf);
+  }
+  // зворотні дієслова позначені, а решта — ні
+  assert.deepEqual(verbs.filter(v => v.reflexive).map(v => v.infinitive), ["sentirse", "ponerse"]);
   assert.equal(verbs.filter(v => v.group === "irregular").length, Object.keys(expect).length);
 });
 
-test("у кожного з 240 речень є своя форма дієслова, переклад, а запасні порядки — з тих самих слів", () => {
+test("у кожному з 252 речень є своя форма дієслова (зворотна — разом із займенником), переклад, а запасні порядки — з тих самих слів", () => {
   for (const v of verbs) for (const p of PERSONS) {
     const s = v.sentences[p];
     assert.ok(s.uk.trim(), `${v.infinitive} ${p}: немає перекладу`);
     for (const variant of [s.es, ...(s.alt ?? [])]) {
-      assert.ok(tokensOf(variant).includes(v.forms[p]), `${v.infinitive} ${p}: у «${variant}» немає ${v.forms[p]}`);
+      // форма може бути з двох слів (me siento): шукаємо її як послідовність слів
+      assert.ok(` ${tokensOf(variant).join(" ")} `.includes(` ${v.forms[p]} `), `${v.infinitive} ${p}: у «${variant}» немає ${v.forms[p]}`);
       assert.deepEqual(chipsOf(variant).map(c => c.toLowerCase()).sort(), chipsOf(s.es).map(c => c.toLowerCase()).sort());
     }
   }
@@ -177,10 +195,10 @@ test("слово переставляється, додається чи заб�
 
 const everyKey = () => verbs.flatMap(v => PERSONS.flatMap(p => [answerKey(v.infinitive, p, "form"), answerKey(v.infinitive, p, "order")]));
 
-test("усього можливих відповідей 480: 40 дієслів × 6 осіб × форма й речення", () => {
+test("усього можливих відповідей 504: 42 дієслова × 6 осіб × форма й речення", () => {
   const p = progressOf(new Set(), verbs);
-  assert.deepEqual([p.done, p.total, p.percent, p.perStep], [0, 480, 0, 240]);
-  assert.equal(everyKey().length, 480);
+  assert.deepEqual([p.done, p.total, p.percent, p.perStep], [0, 504, 0, 252]);
+  assert.equal(everyKey().length, 504);
 });
 
 test("прогрес — частка правильних відповідей від усіх можливих; повтор того самого не додається", () => {
@@ -192,11 +210,11 @@ test("прогрес — частка правильних відповідей 
   // та сама відповідь вдруге — множина не росте
   done.add(answerKey("hablar", "yo", "form"));
   assert.equal(progressOf(done, verbs).done, 3);
-  // 100% — лише коли справді все; 479 із 480 — ще 99%
+  // 100% — лише коли справді все; 503 із 504 — ще 99%
   const all = new Set(everyKey());
   assert.equal(progressOf(all, verbs).percent, 100);
   all.delete(answerKey("tener", "ellos", "order"));
-  assert.deepEqual([progressOf(all, verbs).done, progressOf(all, verbs).percent], [479, 99]);
+  assert.deepEqual([progressOf(all, verbs).done, progressOf(all, verbs).percent], [503, 99]);
 });
 
 test("ключі неіснуючих дієслів у прогрес не потрапляють", () => {

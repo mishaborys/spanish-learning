@@ -1689,6 +1689,103 @@
           "uk": "Вони мають багато роботи."
         }
       }
+    },
+    {
+      "infinitive": "sentirse",
+      "ukrainian": "почуватися",
+      "group": "irregular",
+      "kind": "stem",
+      "reflexive": true,
+      "forms": {
+        "yo": "me siento",
+        "tu": "te sientes",
+        "el": "se siente",
+        "nosotros": "nos sentimos",
+        "vosotros": "os sentís",
+        "ellos": "se sienten"
+      },
+      "sentences": {
+        "yo": {
+          "es": "Yo me siento feliz con mis amigos.",
+          "uk": "Я почуваюся щасливим серед друзів.",
+          "alt": [
+            "Con mis amigos yo me siento feliz."
+          ]
+        },
+        "tu": {
+          "es": "¿Tú te sientes bien hoy?",
+          "uk": "Ти сьогодні почуваєшся добре?"
+        },
+        "el": {
+          "es": "Ella se siente muy tranquila.",
+          "uk": "Вона почувається дуже спокійно."
+        },
+        "nosotros": {
+          "es": "Nosotros nos sentimos cansados después del trabajo.",
+          "uk": "Ми почуваємося втомленими після роботи.",
+          "alt": [
+            "Después del trabajo nosotros nos sentimos cansados."
+          ]
+        },
+        "vosotros": {
+          "es": "¿Vosotros os sentís contentos?",
+          "uk": "Ви почуваєтеся задоволеними?"
+        },
+        "ellos": {
+          "es": "Ellos se sienten tristes hoy.",
+          "uk": "Сьогодні вони почуваються сумними.",
+          "alt": [
+            "Hoy ellos se sienten tristes."
+          ]
+        }
+      }
+    },
+    {
+      "infinitive": "ponerse",
+      "ukrainian": "ставати (в якомусь стані)",
+      "group": "irregular",
+      "kind": "yo",
+      "reflexive": true,
+      "forms": {
+        "yo": "me pongo",
+        "tu": "te pones",
+        "el": "se pone",
+        "nosotros": "nos ponemos",
+        "vosotros": "os ponéis",
+        "ellos": "se ponen"
+      },
+      "sentences": {
+        "yo": {
+          "es": "Yo me pongo nervioso antes de un examen.",
+          "uk": "Я нервую (стаю нервовим) перед іспитом.",
+          "alt": [
+            "Antes de un examen yo me pongo nervioso."
+          ]
+        },
+        "tu": {
+          "es": "¿Tú te pones triste cuando llueve?",
+          "uk": "Ти сумуєш (стаєш сумним), коли йде дощ?"
+        },
+        "el": {
+          "es": "Él se pone muy contento con una buena noticia.",
+          "uk": "Він дуже радіє (стає щасливим) від гарної новини."
+        },
+        "nosotros": {
+          "es": "Nosotros nos ponemos nerviosos cuando hablamos en público.",
+          "uk": "Ми нервуємо, коли виступаємо прилюдно."
+        },
+        "vosotros": {
+          "es": "Vosotros os ponéis muy contentos los viernes.",
+          "uk": "Ви дуже радієте по п'ятницях.",
+          "alt": [
+            "Los viernes vosotros os ponéis muy contentos."
+          ]
+        },
+        "ellos": {
+          "es": "Ellos se ponen enfadados cuando pierden.",
+          "uk": "Вони стають злими, коли програють."
+        }
+      }
     }
   ]
 }

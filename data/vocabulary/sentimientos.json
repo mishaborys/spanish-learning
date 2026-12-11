@@ -1,0 +1,202 @@
+{
+  "id": "sentimientos",
+  "title": "Emociones y sentimientos — слова з уроку",
+  "description": "Слова з уроку про емоції: наляканий, здивований, упевнений, довіра, новина, а також дієслова й слова для розмови про почуття",
+  "added_at": "2026-12-11T16:35:00+02:00",
+  "groups": [
+    {
+      "id": "emociones",
+      "title": "Емоції й почуття",
+      "emoji": "😊",
+      "words": [
+        {
+          "spanish": "asustado/a",
+          "pronunciation": "асустАдо",
+          "ukrainian": "наляканий",
+          "part_of_speech": "adjective",
+          "emoji": "😨",
+          "sound_association": "«асустадо» → «А, СУСТАВИ ТРЯСУТЬСЯ!» — так буває зі страху: наляканий",
+          "example_es": "Estoy asustada antes de la entrevista.",
+          "example_uk": "Я налякана перед співбесідою."
+        },
+        {
+          "spanish": "sorprendido/a",
+          "pronunciation": "сорпрендІдо",
+          "ukrainian": "здивований",
+          "part_of_speech": "adjective",
+          "emoji": "😮",
+          "sound_association": "«сорпрендідо» → СЮРПРИЗ — те саме коріння: здивований сюрпризом",
+          "example_es": "¡Qué sorpresa! Estoy sorprendido.",
+          "example_uk": "Ось це сюрприз! Я здивований."
+        },
+        {
+          "spanish": "inseguro/a",
+          "pronunciation": "інсегУро",
+          "ukrainian": "невпевнений",
+          "part_of_speech": "adjective",
+          "emoji": "😟",
+          "sound_association": "«інсегуро» → ІН- (не) + СЕКЬЮРІТІ (security) — безпеки немає: невпевнений",
+          "example_es": "Antes de hablar en público, estoy inseguro.",
+          "example_uk": "Перед тим як виступати прилюдно, я почуваюся невпевнено."
+        },
+        {
+          "spanish": "seguro/a",
+          "pronunciation": "сегУро",
+          "ukrainian": "певний, упевнений",
+          "part_of_speech": "adjective",
+          "emoji": "✅",
+          "sound_association": "«сегуро» → СЕКЬЮРІТІ (security) — почуваєшся в безпеці: упевнений. Протилежне до inseguro/a",
+          "example_es": "Seguro que todo va bien.",
+          "example_uk": "Напевно, усе добре."
+        },
+        {
+          "spanish": "la sorpresa",
+          "pronunciation": "сорпрЕса",
+          "ukrainian": "сюрприз, здивування",
+          "part_of_speech": "noun",
+          "emoji": "🎁",
+          "sound_association": "«сорпреса» → СЮРПРИЗ — те саме слово, що українське",
+          "example_es": "¡Qué sorpresa!",
+          "example_uk": "Ось це сюрприз!"
+        },
+        {
+          "spanish": "la preocupación",
+          "pronunciation": "преокупасьйОН",
+          "ukrainian": "хвилювання, тривога",
+          "part_of_speech": "noun",
+          "emoji": "😟",
+          "sound_association": "«преокупасьйон» ≈ PREOCCUPATION (англ.) — думки зайняті тривогою: хвилювання",
+          "example_es": "Tiene estrés y preocupación.",
+          "example_uk": "У нього стрес і хвилювання."
+        },
+        {
+          "spanish": "la confianza",
+          "pronunciation": "конфьянса",
+          "ukrainian": "впевненість, довіра",
+          "part_of_speech": "noun",
+          "emoji": "🤝",
+          "sound_association": "«конфіанса» → КОНФІДЕНЦІЙНИЙ — те, що довіряєш: довіра, впевненість",
+          "example_es": "Tengo mucha confianza en mis amigos.",
+          "example_uk": "Я дуже довіряю своїм друзям."
+        },
+        {
+          "spanish": "la noticia",
+          "pronunciation": "нотІсья",
+          "ukrainian": "новина",
+          "part_of_speech": "noun",
+          "emoji": "📰",
+          "sound_association": "«нотісья» → НОТИФІКАЦІЯ (notification) — сповіщення з новиною: новина",
+          "example_es": "Cuando recibo una buena noticia, me pongo muy contento.",
+          "example_uk": "Коли отримую добру новину, я дуже радію."
+        },
+        {
+          "spanish": "¡Ánimo!",
+          "pronunciation": "Анімо",
+          "ukrainian": "тримайся! бадьоріше!",
+          "part_of_speech": "interjection",
+          "emoji": "💪",
+          "sound_association": "«анімо» → АНІМАЦІЯ — те, що оживляє й підбадьорює: тримайся!",
+          "example_es": "¡Ánimo! Después de la entrevista, llámame.",
+          "example_uk": "Тримайся! Після співбесіди зателефонуй мені."
+        }
+      ]
+    },
+    {
+      "id": "verbos",
+      "title": "Дієслова й слова для опису стану",
+      "emoji": "🔄",
+      "words": [
+        {
+          "spanish": "entender",
+          "pronunciation": "ентендЕр",
+          "ukrainian": "розуміти",
+          "part_of_speech": "verb",
+          "emoji": "💡",
+          "sound_association": "«ентендер» → ІНТЕЛЕКТ — інтелект розуміє: розуміти. Корінь e → ie: entiendo",
+          "example_es": "Te entiendo. ¿Y cómo te sientes ahora?",
+          "example_uk": "Я тебе розумію. А як ти почуваєшся зараз?"
+        },
+        {
+          "spanish": "sonreír",
+          "pronunciation": "сонреІр",
+          "ukrainian": "усміхатися",
+          "part_of_speech": "verb",
+          "emoji": "🙂",
+          "sound_association": "«сонреір» → СОНЦЕ + РЕГІТ — сонце, що сміється: усміхатися. Форми з наголошеним i: sonríe, sonríes",
+          "example_es": "Mi hermana siempre sonríe.",
+          "example_uk": "Моя сестра завжди усміхається."
+        },
+        {
+          "spanish": "preocuparse",
+          "pronunciation": "преокупАрсе",
+          "ukrainian": "хвилюватися",
+          "part_of_speech": "verb",
+          "emoji": "😬",
+          "sound_association": "«преокупарсе» ≈ PREOCCUPIED (англ.) — думки зайняті тривогою: хвилюватися",
+          "example_es": "No te preocupes. Todo va bien.",
+          "example_uk": "Не хвилюйся. Усе добре."
+        },
+        {
+          "spanish": "ponerse",
+          "pronunciation": "понЕрсе",
+          "ukrainian": "ставати (в якомусь стані)",
+          "part_of_speech": "verb",
+          "emoji": "😰",
+          "sound_association": "«понерсе нервіосо» → ПОНЕРВУВАТИ — ponerse nervioso: почати нервувати",
+          "example_es": "Cuando hablo en público, me pongo nervioso.",
+          "example_uk": "Коли виступаю прилюдно, я починаю нервувати."
+        },
+        {
+          "spanish": "la personalidad",
+          "pronunciation": "персоналідАд",
+          "ukrainian": "особистість, характер",
+          "part_of_speech": "noun",
+          "emoji": "🎭",
+          "sound_association": "«персоналідад» → ПЕРСОНАЛЬНИЙ — те саме коріння: особистість",
+          "example_es": "Ana tiene una personalidad muy alegre.",
+          "example_uk": "У Ани дуже життєрадісна особистість."
+        },
+        {
+          "spanish": "el estado",
+          "pronunciation": "естАдо",
+          "ukrainian": "стан",
+          "part_of_speech": "noun",
+          "emoji": "🔄",
+          "sound_association": "«естадо» → СТАТУС (state, status) — те саме коріння: стан",
+          "example_es": "Estar se usa para hablar de un estado.",
+          "example_uk": "Estar вживаємо, коли говоримо про стан."
+        },
+        {
+          "spanish": "el cambio",
+          "pronunciation": "кАмбіо",
+          "ukrainian": "зміна",
+          "part_of_speech": "noun",
+          "emoji": "🔀",
+          "sound_association": "«камбіо» ≈ КАМБЕК — різка зміна ходу гри: зміна",
+          "example_es": "Ponerse expresa un cambio de estado.",
+          "example_uk": "Ponerse виражає зміну стану."
+        },
+        {
+          "spanish": "bastante",
+          "pronunciation": "бастАнте",
+          "ukrainian": "досить, доволі",
+          "part_of_speech": "adverb",
+          "emoji": "➕",
+          "sound_association": "«бастанте» → БАСТА! (як в італійській «basta» — досить): достатньо, доволі",
+          "example_es": "Soy una persona bastante tímida.",
+          "example_uk": "Я доволі сором'язлива людина."
+        },
+        {
+          "spanish": "mal",
+          "pronunciation": "маль",
+          "ukrainian": "погано",
+          "part_of_speech": "adverb",
+          "emoji": "👎",
+          "sound_association": "«маль» → МАЛО — мало хорошого: погано",
+          "example_es": "Tengo miedo de hablar mal.",
+          "example_uk": "Боюся говорити погано."
+        }
+      ]
+    }
+  ]
+}

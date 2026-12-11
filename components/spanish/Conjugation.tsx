@@ -181,6 +181,7 @@ function Pair({ verb, person, last, onAnswer, onDone }: {
             <p className="text-xs uppercase tracking-wide text-muted-foreground">Впиши форму</p>
             <p className="text-4xl font-bold tracking-tight">{verb.infinitive}</p>
             <p className="text-sm text-muted-foreground">{verb.ukrainian}</p>
+            {verb.reflexive && <p data-reflexive className="text-xs text-muted-foreground">зворотне: пиши разом із me / te / se / nos / os</p>}
             <p className="inline-block mt-0.5 rounded-full bg-primary/10 text-primary px-4 py-1 text-lg font-semibold">
               {PERSON_LABEL[person]}
             </p>
@@ -190,7 +191,7 @@ function Pair({ verb, person, last, onAnswer, onDone }: {
             <div className={`rounded-2xl border-2 px-3 py-2 text-center text-sm ${formOk ? "swipe-counter-known" : "swipe-counter-unknown"}`}>
               {formOk ? "Правильно!" : <>Правильно: <strong className="text-base">{expected}</strong></>}
               <span className="block text-xs opacity-80">
-                {KIND_LABEL[verb.kind]}
+                {KIND_LABEL[verb.kind]}{verb.reflexive && " · зворотне"}
               </span>
             </div>
           )}

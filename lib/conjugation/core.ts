@@ -38,6 +38,8 @@ export type ConjVerb = {
   ukrainian: string;
   group: "regular" | "irregular";
   kind: Kind;
+  /** Зворотне дієслово (sentirse, ponerse): форма пишеться разом із me / te / se / nos / os / se. */
+  reflexive?: boolean;
   forms: Record<Person, string>;
   sentences: Record<Person, Sentence>;
 };
