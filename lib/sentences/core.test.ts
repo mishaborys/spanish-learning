@@ -275,3 +275,40 @@ test("емоції: у питаннях sentirse немає варіанта est
     if (tag === "estar") assert.doesNotMatch(opts, /siento|sientes|siente|sentimos|sentís|sienten/, `${s.id}`);
   }
 });
+
+// ─── Колода «El carácter»: muy, bastante, un poco, demasiado ──────────────────
+
+const car = loadSentenceDeck("el-caracter")!;
+
+test("колода характеру — вибір, підключена до своєї теми", () => {
+  assert.equal(car.kind, "choice");
+  assert.equal(sentenceDeckForTopic("el-caracter")?.id, "el-caracter");
+  assert.equal(new Set(car.sentences.map(s => s.id)).size, car.sentences.length);
+  assert.ok(car.sentences.length >= 30);
+});
+
+test("характер: один пропуск, відповідь серед варіантів, es = пропуск + відповідь, кожне слово тренується", () => {
+  for (const s of car.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.ok(s.options!.includes(s.answer!), `${s.id}: відповіді немає серед варіантів`);
+    assert.equal(new Set(s.options).size, s.options!.length, `${s.id}: варіанти повторюються`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    for (const t of s.tags ?? []) assert.ok(car.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+  for (const tag of ["muy", "bastante", "poco", "demasiado", "adj", "invariable"]) {
+    assert.ok(car.sentences.filter(s => s.tags?.includes(tag)).length >= 4, `${tag}: замало питань`);
+  }
+});
+
+test("характер: відповідь відповідає правилу, а muy і bastante не стоять разом (обидва можливі)", () => {
+  const answerOf: Record<string, string> = { muy: "muy", bastante: "bastante", poco: "un poco", demasiado: "demasiado" };
+  for (const s of car.sentences) {
+    const tag = s.tags![0];
+    if (answerOf[tag]) assert.equal(s.answer, answerOf[tag], `${s.id}: ${tag} має відповідь ${answerOf[tag]}`);
+    if (tag === "adj") assert.doesNotMatch(s.answer!, /^(muy|bastante|un poco|demasiado)$/, `${s.id}`);
+    if (tag === "invariable") assert.match(s.answer!, /^(muy|bastante)$/, `${s.id}`);
+    const opts = s.options!;
+    assert.ok(!(opts.includes("muy") && opts.includes("bastante")), `${s.id}: muy і bastante разом`);
+  }
+});

@@ -1,0 +1,222 @@
+{
+  "id": "el-caracter",
+  "title": "El carácter — слова з уроку",
+  "description": "Слова з уроку про характер: прикметники для опису людини й слова для розмови про рівень риси: demasiado, un poco, al principio, por suerte",
+  "added_at": "2026-12-15T17:58:00+02:00",
+  "groups": [
+    {
+      "id": "caracter",
+      "title": "Характер людини",
+      "emoji": "🧑",
+      "words": [
+        {
+          "spanish": "simpático/a",
+          "pronunciation": "симпАтіко",
+          "ukrainian": "симпатичний, приємний у спілкуванні",
+          "part_of_speech": "adjective",
+          "emoji": "😊",
+          "sound_association": "«симпАтіко» → «СИМПАТИЧНИЙ» — те саме слово, але про характер: приємний у спілкуванні",
+          "example_es": "Mi mejor amiga es muy simpática.",
+          "example_uk": "Моя найкраща подруга дуже симпатична."
+        },
+        {
+          "spanish": "amable",
+          "pronunciation": "амАбле",
+          "ukrainian": "привітний, люб'язний",
+          "part_of_speech": "adjective",
+          "emoji": "🙂",
+          "sound_association": "«амАбле» — те саме слово, що англійське «amiable»: привітний",
+          "example_es": "Mi vecino es muy amable.",
+          "example_uk": "Мій сусід дуже привітний."
+        },
+        {
+          "spanish": "perezoso/a",
+          "pronunciation": "пересОсо",
+          "ukrainian": "ледачий",
+          "part_of_speech": "adjective",
+          "emoji": "🦥",
+          "sound_association": "«пересОсо» → «ПЕРЕ-СОН» — хто забагато спить, той ледачий",
+          "example_es": "Mi hermano es perezoso: nunca ayuda en casa.",
+          "example_uk": "Мій брат ледачий: ніколи не допомагає вдома."
+        },
+        {
+          "spanish": "generoso/a",
+          "pronunciation": "хенерОсо",
+          "ukrainian": "щедрий",
+          "part_of_speech": "adjective",
+          "emoji": "🎁",
+          "sound_association": "«хенерОсо» — те саме слово, що англійське «generous»: щедрий",
+          "example_es": "Mis padres son muy generosos.",
+          "example_uk": "Мої батьки дуже щедрі."
+        },
+        {
+          "spanish": "egoísta",
+          "pronunciation": "егоЇста",
+          "ukrainian": "егоїст, егоїстичний",
+          "part_of_speech": "adjective",
+          "emoji": "🙋",
+          "sound_association": "«егоЇста» — те саме слово, що «егоїст» (форма однакова для чоловіка й жінки)",
+          "example_es": "Pedro es egoísta: solo piensa en él mismo.",
+          "example_uk": "Педро егоїст: думає лише про себе."
+        },
+        {
+          "spanish": "gracioso/a",
+          "pronunciation": "грасьйОсо",
+          "ukrainian": "кумедний, смішний",
+          "part_of_speech": "adjective",
+          "emoji": "😄",
+          "sound_association": "«грасьйОсо» → «ГРАЦІОЗНО» жартує — кумедний",
+          "example_es": "Mi hermano es muy gracioso.",
+          "example_uk": "Мій брат дуже кумедний."
+        },
+        {
+          "spanish": "responsable",
+          "pronunciation": "респонсАбле",
+          "ukrainian": "відповідальний",
+          "part_of_speech": "adjective",
+          "emoji": "📋",
+          "sound_association": "«респонсАбле» — те саме слово, що англійське «responsible»: відповідальний",
+          "example_es": "En su trabajo, es bastante responsable.",
+          "example_uk": "На роботі він досить відповідальний."
+        },
+        {
+          "spanish": "ordenado/a",
+          "pronunciation": "орденАдо",
+          "ukrainian": "акуратний, організований",
+          "part_of_speech": "adjective",
+          "emoji": "🗂️",
+          "sound_association": "«орденАдо» → «ОРДЕН за порядок» — хто все тримає в порядку, той акуратний",
+          "example_es": "¿Eres ordenado o desordenado?",
+          "example_uk": "Ти акуратний чи неакуратний?"
+        },
+        {
+          "spanish": "ansioso/a",
+          "pronunciation": "ансьйОсо",
+          "ukrainian": "тривожний, нервовий",
+          "part_of_speech": "adjective",
+          "emoji": "😰",
+          "sound_association": "«ансьйОсо» — те саме слово, що англійське «anxious» (тривога — la ansiedad)",
+          "example_es": "Soy un poco ansiosa antes de un examen.",
+          "example_uk": "Я трохи тривожуся перед іспитом."
+        },
+        {
+          "spanish": "especial",
+          "pronunciation": "еспесьЯль",
+          "ukrainian": "особливий",
+          "part_of_speech": "adjective",
+          "emoji": "✨",
+          "sound_association": "«еспесьЯль» → «СПЕЦІАЛЬНИЙ»: особливий",
+          "example_es": "Ella es una persona muy especial para mí.",
+          "example_uk": "Вона дуже особлива людина для мене."
+        }
+      ]
+    },
+    {
+      "id": "expresiones",
+      "title": "Слова й вирази з уроку",
+      "emoji": "💬",
+      "words": [
+        {
+          "spanish": "demasiado",
+          "pronunciation": "демасьЯдо",
+          "ukrainian": "занадто, надто",
+          "part_of_speech": "adverb",
+          "emoji": "⚠️",
+          "sound_association": "«демасьЯдо» → «ДЕ МАСА ЯДУ!» — занадто багато",
+          "example_es": "Es demasiado serio con el trabajo.",
+          "example_uk": "Він занадто серйозний щодо роботи."
+        },
+        {
+          "spanish": "un poco",
+          "pronunciation": "ун пОко",
+          "ukrainian": "трохи",
+          "part_of_speech": "adverb",
+          "emoji": "🤏",
+          "sound_association": "«пОко» → «ПОКИ»: пока трохи почекай",
+          "example_es": "Marta es un poco tímida.",
+          "example_uk": "Марта трохи сором'язлива."
+        },
+        {
+          "spanish": "la broma",
+          "pronunciation": "ла брОма",
+          "ukrainian": "жарт",
+          "part_of_speech": "noun",
+          "emoji": "🤡",
+          "sound_association": "«брОма» → «БРО» (англ. bro): «Бро, це просто жарт»; hacer bromas — жартувати",
+          "example_es": "Mi hermano siempre hace bromas.",
+          "example_uk": "Мій брат завжди жартує."
+        },
+        {
+          "spanish": "al principio",
+          "pronunciation": "аль принсІпьйо",
+          "ukrainian": "спочатку, на початку",
+          "part_of_speech": "phrase",
+          "emoji": "🏁",
+          "sound_association": "«принсІпьйо» → «ПРИНЦИП»: у принципі, з самого початку",
+          "example_es": "Al principio no habla mucho.",
+          "example_uk": "Спочатку вона мало говорить."
+        },
+        {
+          "spanish": "por suerte",
+          "pronunciation": "пор суЕрте",
+          "ukrainian": "на щастя",
+          "part_of_speech": "phrase",
+          "emoji": "🍀",
+          "sound_association": "«суЕрте» → «СУЄТА»: усе було суєтою, але на щастя встигли",
+          "example_es": "No nos gusta la gente perezosa, pero, por suerte, Marta no es así.",
+          "example_uk": "Нам не подобаються ледачі люди, але, на щастя, Марта не така."
+        },
+        {
+          "spanish": "suficiente",
+          "pronunciation": "суфісьЕнте",
+          "ukrainian": "достатній, достатньо",
+          "part_of_speech": "adjective",
+          "emoji": "✅",
+          "sound_association": "«суфісьЕнте» — те саме слово, що англійське «sufficient»: достатньо",
+          "example_es": "No descansa lo suficiente.",
+          "example_uk": "Він недостатньо відпочиває."
+        },
+        {
+          "spanish": "la amistad",
+          "pronunciation": "ла амістАд",
+          "ukrainian": "дружба",
+          "part_of_speech": "noun",
+          "emoji": "🤝",
+          "sound_association": "«амістАд» → «АМІ» (фр. ami — друг) + «СТАД»: дружба",
+          "example_es": "Nuestra amistad es muy importante.",
+          "example_uk": "Наша дружба дуже важлива."
+        },
+        {
+          "spanish": "el defecto",
+          "pronunciation": "ель дефЕкто",
+          "ukrainian": "недолік, вада",
+          "part_of_speech": "noun",
+          "emoji": "🔧",
+          "sound_association": "«дефЕкто» — те саме слово, що «дефект»",
+          "example_es": "Su único defecto es que a veces es demasiado seria.",
+          "example_uk": "Її єдиний недолік у тому, що іноді вона занадто серйозна."
+        },
+        {
+          "spanish": "pensar en",
+          "pronunciation": "пенсАр ен",
+          "ukrainian": "думати про",
+          "part_of_speech": "verb",
+          "emoji": "💭",
+          "sound_association": "«пенсАр» → «ПЕНСІЯ»: думає про пенсію. Зміна: e → ie (pienso)",
+          "example_es": "Solo piensa en él mismo.",
+          "example_uk": "Він думає лише про себе."
+        },
+        {
+          "spanish": "gran",
+          "pronunciation": "гран",
+          "ukrainian": "великий, чудовий (перед іменником)",
+          "part_of_speech": "adjective",
+          "emoji": "🌟",
+          "sound_association": "«гран» → «ГРАН-ПРІ»: велика, чудова. Лише перед іменником: una gran amiga",
+          "example_es": "Ella es una gran amiga.",
+          "example_uk": "Вона чудова подруга."
+        }
+      ]
+    }
+  ]
+}

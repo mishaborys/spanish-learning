@@ -1,0 +1,589 @@
+{
+  "id": "el-caracter",
+  "kind": "choice",
+  "title": "muy, bastante, un poco, demasiado — характер людини",
+  "intro": "Обери слово, яке підходить за змістом: muy, bastante, un poco чи demasiado, або прикметник, що описує характер.",
+  "rules": {
+    "muy": "muy — високий рівень, зазвичай плюс",
+    "bastante": "bastante — середній рівень, «досить»",
+    "poco": "un poco — низький рівень, «трохи»",
+    "demasiado": "demasiado — забагато, мінус",
+    "adj": "прикметник характеру за описом",
+    "invariable": "muy / bastante не змінюються"
+  },
+  "sentences": [
+    {
+      "id": "k01",
+      "blank": "Mi mejor amiga es ___ simpática: todo el mundo la quiere.",
+      "es": "Mi mejor amiga es muy simpática: todo el mundo la quiere.",
+      "uk": "Моя найкраща подруга дуже симпатична: її любить увесь світ.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k02",
+      "blank": "Mis padres son ___ generosos: siempre comparten todo con nosotros.",
+      "es": "Mis padres son muy generosos: siempre comparten todo con nosotros.",
+      "uk": "Мої батьки дуже щедрі: вони завжди ділять з нами все.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k03",
+      "blank": "Mi hermano es ___ divertido: hace bromas y todos nos reímos.",
+      "es": "Mi hermano es muy divertido: hace bromas y todos nos reímos.",
+      "uk": "Мій брат дуже веселий: жартує, і ми всі сміємося.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k04",
+      "blank": "Soy ___ trabajadora: estudio todos los días y hago todas mis tareas.",
+      "es": "Soy muy trabajadora: estudio todos los días y hago todas mis tareas.",
+      "uk": "Я дуже працьовита: вчуся щодня й роблю всі завдання.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k05",
+      "blank": "Mi vecino es ___ amable: siempre saluda y ayuda a todos.",
+      "es": "Mi vecino es muy amable: siempre saluda y ayuda a todos.",
+      "uk": "Мій сусід дуже привітний: завжди вітається й допомагає всім.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k06",
+      "blank": "Lucía es ___ alegre: siempre sonríe y le gusta hablar con todo el mundo.",
+      "es": "Lucía es muy alegre: siempre sonríe y le gusta hablar con todo el mundo.",
+      "uk": "Лусія дуже життєрадісна: завжди усміхається і любить говорити з усіма.",
+      "options": [
+        "muy",
+        "un poco",
+        "demasiado"
+      ],
+      "answer": "muy",
+      "tags": [
+        "muy"
+      ],
+      "note": "найвищий рівень, і це добре → muy"
+    },
+    {
+      "id": "k07",
+      "blank": "Mi profesor no es el más trabajador de todos, pero tampoco es perezoso: es ___ trabajador.",
+      "es": "Mi profesor no es el más trabajador de todos, pero tampoco es perezoso: es bastante trabajador.",
+      "uk": "Мій учитель не найпрацьовитіший з усіх, але й не ледачий: він досить працьовитий.",
+      "options": [
+        "bastante",
+        "demasiado"
+      ],
+      "answer": "bastante",
+      "tags": [
+        "bastante"
+      ],
+      "note": "середній рівень («досить»): не максимум, але й не мало → bastante"
+    },
+    {
+      "id": "k08",
+      "blank": "Carlos es ___ simpático: no habla con todos, pero es amable con casi todos.",
+      "es": "Carlos es bastante simpático: no habla con todos, pero es amable con casi todos.",
+      "uk": "Карлос досить симпатичний: не розмовляє з усіма, але привітний майже з усіма.",
+      "options": [
+        "bastante",
+        "un poco"
+      ],
+      "answer": "bastante",
+      "tags": [
+        "bastante"
+      ],
+      "note": "середній рівень («досить»): не максимум, але й не мало → bastante"
+    },
+    {
+      "id": "k09",
+      "blank": "Nuestro jefe prepara bien las reuniones y casi nunca llega tarde: es ___ responsable.",
+      "es": "Nuestro jefe prepara bien las reuniones y casi nunca llega tarde: es bastante responsable.",
+      "uk": "Наш начальник добре готує наради й майже ніколи не спізнюється: він досить відповідальний.",
+      "options": [
+        "bastante",
+        "demasiado"
+      ],
+      "answer": "bastante",
+      "tags": [
+        "bastante"
+      ],
+      "note": "середній рівень («досить»): не максимум, але й не мало → bastante"
+    },
+    {
+      "id": "k10",
+      "blank": "Escala: un poco → ___ → muy → demasiado.",
+      "es": "Escala: un poco → bastante → muy → demasiado.",
+      "uk": "Шкала: трохи → досить → дуже → занадто.",
+      "options": [
+        "bastante",
+        "siempre",
+        "nunca"
+      ],
+      "answer": "bastante",
+      "tags": [
+        "bastante"
+      ],
+      "note": "шкала від меншого до більшого: un poco → bastante → muy → demasiado"
+    },
+    {
+      "id": "k11",
+      "blank": "Marta a veces es ___ tímida con gente nueva, pero después habla más.",
+      "es": "Marta a veces es un poco tímida con gente nueva, pero después habla más.",
+      "uk": "Марта іноді трохи сором'язлива з новими людьми, але потім розмовляє більше.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k12",
+      "blank": "Mi hermano es ___ perezoso: solo los lunes no quiere trabajar.",
+      "es": "Mi hermano es un poco perezoso: solo los lunes no quiere trabajar.",
+      "uk": "Мій брат трохи ледачий: лише в понеділок не хоче працювати.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k13",
+      "blank": "Soy ___ egoísta cuando estoy cansado, pero normalmente comparto mis cosas.",
+      "es": "Soy un poco egoísta cuando estoy cansado, pero normalmente comparto mis cosas.",
+      "uk": "Я трохи егоїст, коли втомлений, але зазвичай ділюся своїми речами.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k14",
+      "blank": "Mi amigo es ___ serio al principio, pero luego se ríe mucho.",
+      "es": "Mi amigo es un poco serio al principio, pero luego se ríe mucho.",
+      "uk": "Мій друг спочатку трохи серйозний, але потім багато сміється.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k15",
+      "blank": "Ella es ___ tímida solo con gente nueva, y no es un problema.",
+      "es": "Ella es un poco tímida solo con gente nueva, y no es un problema.",
+      "uk": "Вона трохи сором'язлива лише з новими людьми, і це не проблема.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k16",
+      "blank": "Soy ___ perezosa los domingos, pero el resto de la semana trabajo mucho.",
+      "es": "Soy un poco perezosa los domingos, pero el resto de la semana trabajo mucho.",
+      "uk": "Я трохи ледача по неділях, але решту тижня багато працюю.",
+      "options": [
+        "un poco",
+        "muy",
+        "demasiado"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "низький рівень («трохи»), часто для невеликої вади → un poco"
+    },
+    {
+      "id": "k17",
+      "blank": "Mi hermano es ___ perezoso: nunca ayuda en casa y eso es un problema.",
+      "es": "Mi hermano es demasiado perezoso: nunca ayuda en casa y eso es un problema.",
+      "uk": "Мій брат занадто ледачий: ніколи не допомагає вдома, і це проблема.",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k18",
+      "blank": "Marta es ___ trabajadora: no descansa lo suficiente.",
+      "es": "Marta es demasiado trabajadora: no descansa lo suficiente.",
+      "uk": "Марта занадто працьовита: вона недостатньо відпочиває.",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k19",
+      "blank": "Pedro es ___ egoísta: solo piensa en él mismo y no comparte nada.",
+      "es": "Pedro es demasiado egoísta: solo piensa en él mismo y no comparte nada.",
+      "uk": "Педро занадто егоїстичний: думає лише про себе й нічим не ділиться.",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k20",
+      "blank": "Mi compañera es ___ tímida: casi no habla con nadie y eso le molesta.",
+      "es": "Mi compañera es demasiado tímida: casi no habla con nadie y eso le molesta.",
+      "uk": "Моя колега занадто сором'язлива: майже ні з ким не розмовляє, і це її турбує.",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k21",
+      "blank": "Tu hermano es ___ serio: ¡nunca sonríe y no es normal!",
+      "es": "Tu hermano es demasiado serio: ¡nunca sonríe y no es normal!",
+      "uk": "Твій брат занадто серйозний: ніколи не усміхається, і це ненормально!",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k22",
+      "blank": "Eres ___ generoso: das todo y después no tienes nada para ti.",
+      "es": "Eres demasiado generoso: das todo y después no tienes nada para ti.",
+      "uk": "Ти занадто щедрий: віддаєш усе, а потім нічого не маєш для себе.",
+      "options": [
+        "demasiado",
+        "un poco",
+        "bastante"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "забагато, і це проблема (мінус) → demasiado"
+    },
+    {
+      "id": "k23",
+      "blank": "Escala: un poco → bastante → muy → ___.",
+      "es": "Escala: un poco → bastante → muy → demasiado.",
+      "uk": "Шкала: трохи → досить → дуже → занадто.",
+      "options": [
+        "demasiado",
+        "siempre",
+        "poco"
+      ],
+      "answer": "demasiado",
+      "tags": [
+        "demasiado"
+      ],
+      "note": "найвищий щабель шкали — забагато, зазвичай мінус: demasiado"
+    },
+    {
+      "id": "k24",
+      "blank": "Escala: ___ → bastante → muy → demasiado.",
+      "es": "Escala: un poco → bastante → muy → demasiado.",
+      "uk": "Шкала: трохи → досить → дуже → занадто.",
+      "options": [
+        "un poco",
+        "nunca",
+        "mucho"
+      ],
+      "answer": "un poco",
+      "tags": [
+        "poco"
+      ],
+      "note": "найнижчий щабель шкали — un poco"
+    },
+    {
+      "id": "k25",
+      "blank": "Mi hermano nunca ayuda en casa y no quiere trabajar. Es muy ___.",
+      "es": "Mi hermano nunca ayuda en casa y no quiere trabajar. Es muy perezoso.",
+      "uk": "Мій брат ніколи не допомагає вдома й не хоче працювати. Він дуже ледачий.",
+      "options": [
+        "perezoso",
+        "trabajador",
+        "generoso"
+      ],
+      "answer": "perezoso",
+      "tags": [
+        "adj"
+      ],
+      "note": "perezoso — ледачий («не любить працювати»)"
+    },
+    {
+      "id": "k26",
+      "blank": "Marta siempre comparte su comida y su tiempo. Es muy ___.",
+      "es": "Marta siempre comparte su comida y su tiempo. Es muy generosa.",
+      "uk": "Марта завжди ділиться їжею й часом. Вона дуже щедра.",
+      "options": [
+        "generosa",
+        "egoísta",
+        "tímida"
+      ],
+      "answer": "generosa",
+      "tags": [
+        "adj"
+      ],
+      "note": "generoso/a — щедрий («ділиться з іншими»)"
+    },
+    {
+      "id": "k27",
+      "blank": "Pedro solo piensa en él mismo. Es muy ___.",
+      "es": "Pedro solo piensa en él mismo. Es muy egoísta.",
+      "uk": "Педро думає тільки про себе. Він дуже егоїстичний.",
+      "options": [
+        "egoísta",
+        "generoso",
+        "alegre"
+      ],
+      "answer": "egoísta",
+      "tags": [
+        "adj"
+      ],
+      "note": "egoísta — егоїст («думає лише про себе»); форма однакова для чоловіка й жінки"
+    },
+    {
+      "id": "k28",
+      "blank": "Mi hermano siempre sonríe y hace bromas. Es muy ___.",
+      "es": "Mi hermano siempre sonríe y hace bromas. Es muy alegre.",
+      "uk": "Мій брат завжди усміхається й жартує. Він дуже життєрадісний.",
+      "options": [
+        "alegre",
+        "serio",
+        "perezoso"
+      ],
+      "answer": "alegre",
+      "tags": [
+        "adj"
+      ],
+      "note": "alegre — життєрадісний («усміхається, сміється»); форма однакова для чоловіка й жінки"
+    },
+    {
+      "id": "k29",
+      "blank": "Mi profesor casi nunca sonríe y habla de cosas importantes. Es muy ___.",
+      "es": "Mi profesor casi nunca sonríe y habla de cosas importantes. Es muy serio.",
+      "uk": "Мій учитель майже ніколи не усміхається й говорить про важливі речі. Він дуже серйозний.",
+      "options": [
+        "serio",
+        "alegre",
+        "gracioso"
+      ],
+      "answer": "serio",
+      "tags": [
+        "adj"
+      ],
+      "note": "serio/a — серйозний («майже не усміхається»)"
+    },
+    {
+      "id": "k30",
+      "blank": "Ana no habla mucho con gente nueva. Es un poco ___.",
+      "es": "Ana no habla mucho con gente nueva. Es un poco tímida.",
+      "uk": "Ана небагато розмовляє з новими людьми. Вона трохи сором'язлива.",
+      "options": [
+        "tímida",
+        "simpática",
+        "egoísta"
+      ],
+      "answer": "tímida",
+      "tags": [
+        "adj"
+      ],
+      "note": "tímido/a — сором'язливий («мало говорить з новими людьми»)"
+    },
+    {
+      "id": "k31",
+      "blank": "Mi madre estudia y trabaja todos los días. Es muy ___.",
+      "es": "Mi madre estudia y trabaja todos los días. Es muy trabajadora.",
+      "uk": "Моя мама вчиться й працює щодня. Вона дуже працьовита.",
+      "options": [
+        "trabajadora",
+        "perezosa",
+        "tímida"
+      ],
+      "answer": "trabajadora",
+      "tags": [
+        "adj"
+      ],
+      "note": "trabajador/a — працьовитий («працює багато»)"
+    },
+    {
+      "id": "k32",
+      "blank": "Mi vecina es amable y todos la quieren. Es muy ___.",
+      "es": "Mi vecina es amable y todos la quieren. Es muy simpática.",
+      "uk": "Моя сусідка привітна, і її всі люблять. Вона дуже симпатична.",
+      "options": [
+        "simpática",
+        "egoísta",
+        "perezosa"
+      ],
+      "answer": "simpática",
+      "tags": [
+        "adj"
+      ],
+      "note": "simpático/a — симпатичний, приємний у спілкуванні"
+    },
+    {
+      "id": "k33",
+      "blank": "Mis amigas son ___ simpáticas.",
+      "es": "Mis amigas son muy simpáticas.",
+      "uk": "Мої подруги дуже симпатичні.",
+      "options": [
+        "muy",
+        "muchas",
+        "mucho"
+      ],
+      "answer": "muy",
+      "tags": [
+        "invariable"
+      ],
+      "note": "перед прикметником — muy, і він не змінюється за родом і числом (не muchas simpáticas)"
+    },
+    {
+      "id": "k34",
+      "blank": "Nosotros somos ___ trabajadores.",
+      "es": "Nosotros somos muy trabajadores.",
+      "uk": "Ми дуже працьовиті.",
+      "options": [
+        "muy",
+        "muchos",
+        "mucho"
+      ],
+      "answer": "muy",
+      "tags": [
+        "invariable"
+      ],
+      "note": "muy не змінюється: muy trabajadores, а не muchos trabajadores"
+    },
+    {
+      "id": "k35",
+      "blank": "Ellas son ___ alegres.",
+      "es": "Ellas son muy alegres.",
+      "uk": "Вони дуже життєрадісні.",
+      "options": [
+        "muy",
+        "muchas",
+        "mucha"
+      ],
+      "answer": "muy",
+      "tags": [
+        "invariable"
+      ],
+      "note": "перед прикметником muy — без закінчень: muy alegres"
+    },
+    {
+      "id": "k36",
+      "blank": "Mis compañeros son ___ trabajadores.",
+      "es": "Mis compañeros son bastante trabajadores.",
+      "uk": "Мої колеги досить працьовиті.",
+      "options": [
+        "bastante",
+        "bastantes",
+        "bastanta"
+      ],
+      "answer": "bastante",
+      "tags": [
+        "invariable"
+      ],
+      "note": "bastante перед прикметником не змінюється: bastante trabajadores"
+    }
+  ]
+}

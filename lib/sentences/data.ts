@@ -3,7 +3,7 @@ import path from "path";
 import type { SentenceDeck } from "./core";
 
 /** Теми, на сторінці яких є вкладка «Речення»: slug теми → id колоди (`data/sentences/<id>.json`). */
-export const SENTENCE_TOPICS: Record<string, string> = { quedamos: "quedamos", "porque-para-por": "porque-para-por", "encontrar-poder": "encontrar-poder", "emociones-y-sentimientos": "emociones-y-sentimientos" };
+export const SENTENCE_TOPICS: Record<string, string> = { quedamos: "quedamos", "porque-para-por": "porque-para-por", "encontrar-poder": "encontrar-poder", "emociones-y-sentimientos": "emociones-y-sentimientos", "el-caracter": "el-caracter" };
 
 export function loadSentenceDeck(id: string): SentenceDeck | null {
   const file = path.join(process.cwd(), "data/sentences", `${id}.json`);
