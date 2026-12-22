@@ -1,0 +1,584 @@
+{
+  "id": "el-tiempo-2",
+  "kind": "choice",
+  "title": "hace, hay, está — погода",
+  "intro": "Обери слово, яке підходить: hace, hay, está, llueve чи está lloviendo, а також bajo / sobre cero й пору року.",
+  "rules": {
+    "hace": "hace + frío, calor, sol, tiempo",
+    "hay": "hay + nubes, niebla, tormenta",
+    "esta": "está + nublado, despejado, soleado, nevando",
+    "ahora": "llueve — взагалі; está lloviendo — зараз",
+    "cero": "bajo / sobre cero",
+    "estacion": "пори року",
+    "ropa": "що взяти чи вдягти"
+  },
+  "sentences": [
+    {
+      "id": "w01",
+      "blank": "___ mucho calor en verano en España.",
+      "es": "Hace mucho calor en verano en España.",
+      "uk": "В Іспанії влітку дуже спекотно.",
+      "options": [
+        "Hace",
+        "Hay",
+        "Está"
+      ],
+      "answer": "Hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "hace + frío, calor, sol, buen / mal tiempo"
+    },
+    {
+      "id": "w02",
+      "blank": "En invierno ___ mucho frío en Canadá.",
+      "es": "En invierno hace mucho frío en Canadá.",
+      "uk": "У Канаді взимку дуже холодно.",
+      "options": [
+        "hace",
+        "hay",
+        "está"
+      ],
+      "answer": "hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "hace + frío, calor, sol, buen / mal tiempo"
+    },
+    {
+      "id": "w03",
+      "blank": "Hoy ___ buen tiempo: ¡vamos al parque!",
+      "es": "Hoy hace buen tiempo: ¡vamos al parque!",
+      "uk": "Сьогодні гарна погода: ходімо в парк!",
+      "options": [
+        "hace",
+        "hay",
+        "está"
+      ],
+      "answer": "hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "hace + frío, calor, sol, buen / mal tiempo"
+    },
+    {
+      "id": "w04",
+      "blank": "___ mal tiempo y no quiero salir de casa.",
+      "es": "Hace mal tiempo y no quiero salir de casa.",
+      "uk": "Погана погода, і я не хочу виходити з дому.",
+      "options": [
+        "Hace",
+        "Hay",
+        "Es"
+      ],
+      "answer": "Hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "hace + frío, calor, sol, buen / mal tiempo"
+    },
+    {
+      "id": "w05",
+      "blank": "Hoy ___ sol y no hace frío.",
+      "es": "Hoy hace sol y no hace frío.",
+      "uk": "Сьогодні сонячно й не холодно.",
+      "options": [
+        "hace",
+        "está",
+        "es"
+      ],
+      "answer": "hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "hace sol — «сонячно»; з sol вживаємо hace"
+    },
+    {
+      "id": "w06",
+      "blank": "¿Qué tiempo ___ hoy en Madrid?",
+      "es": "¿Qué tiempo hace hoy en Madrid?",
+      "uk": "Яка сьогодні погода в Мадриді?",
+      "options": [
+        "hace",
+        "hay",
+        "está"
+      ],
+      "answer": "hace",
+      "tags": [
+        "hace"
+      ],
+      "note": "питання про погоду: ¿Qué tiempo hace?"
+    },
+    {
+      "id": "w07",
+      "blank": "Esta mañana ___ mucha niebla y no veo bien la calle.",
+      "es": "Esta mañana hay mucha niebla y no veo bien la calle.",
+      "uk": "Сьогодні вранці густий туман, і я погано бачу вулицю.",
+      "options": [
+        "hay",
+        "hace",
+        "está"
+      ],
+      "answer": "hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w08",
+      "blank": "Hoy ___ muchas nubes en el cielo.",
+      "es": "Hoy hay muchas nubes en el cielo.",
+      "uk": "Сьогодні на небі багато хмар.",
+      "options": [
+        "hay",
+        "hace",
+        "está"
+      ],
+      "answer": "hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w09",
+      "blank": "Mira el cielo: ___ una tormenta muy fuerte.",
+      "es": "Mira el cielo: hay una tormenta muy fuerte.",
+      "uk": "Глянь на небо: дуже сильна гроза.",
+      "options": [
+        "hay",
+        "hace",
+        "está"
+      ],
+      "answer": "hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w10",
+      "blank": "Cuando ___ tormenta, prefiero quedarme en casa con un libro.",
+      "es": "Cuando hay tormenta, prefiero quedarme en casa con un libro.",
+      "uk": "Коли гроза, я волію лишитися вдома з книжкою.",
+      "options": [
+        "hay",
+        "hace",
+        "está"
+      ],
+      "answer": "hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w11",
+      "blank": "___ mucha niebla y no se ve la montaña.",
+      "es": "Hay mucha niebla y no se ve la montaña.",
+      "uk": "Дуже густий туман, і гори не видно.",
+      "options": [
+        "Hay",
+        "Hace",
+        "Está"
+      ],
+      "answer": "Hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w12",
+      "blank": "Cuando ___ nubes, parece que va a llover.",
+      "es": "Cuando hay nubes, parece que va a llover.",
+      "uk": "Коли є хмари, здається, що піде дощ.",
+      "options": [
+        "hay",
+        "hace",
+        "está"
+      ],
+      "answer": "hay",
+      "tags": [
+        "hay"
+      ],
+      "note": "hay + іменник: nubes, niebla, tormenta"
+    },
+    {
+      "id": "w13",
+      "blank": "Hoy el cielo ___ nublado y no se ve el sol.",
+      "es": "Hoy el cielo está nublado y no se ve el sol.",
+      "uk": "Сьогодні небо хмарне, і сонця не видно.",
+      "options": [
+        "está",
+        "hace",
+        "hay"
+      ],
+      "answer": "está",
+      "tags": [
+        "esta"
+      ],
+      "note": "está + nublado, despejado, soleado, nevando"
+    },
+    {
+      "id": "w14",
+      "blank": "Después de la lluvia, el cielo ___ despejado.",
+      "es": "Después de la lluvia, el cielo está despejado.",
+      "uk": "Після дощу небо ясне.",
+      "options": [
+        "está",
+        "hace",
+        "hay"
+      ],
+      "answer": "está",
+      "tags": [
+        "esta"
+      ],
+      "note": "está + nublado, despejado, soleado, nevando"
+    },
+    {
+      "id": "w15",
+      "blank": "¡Qué día! ___ soleado y no hace frío.",
+      "es": "¡Qué día! Está soleado y no hace frío.",
+      "uk": "Який день! Сонячно й не холодно.",
+      "options": [
+        "Está",
+        "Hace",
+        "Hay"
+      ],
+      "answer": "Está",
+      "tags": [
+        "esta"
+      ],
+      "note": "está + nublado, despejado, soleado, nevando"
+    },
+    {
+      "id": "w16",
+      "blank": "A veces, cuando ___ nublado, el día parece más triste.",
+      "es": "A veces, cuando está nublado, el día parece más triste.",
+      "uk": "Іноді, коли хмарно, день здається сумнішим.",
+      "options": [
+        "está",
+        "hace",
+        "hay"
+      ],
+      "answer": "está",
+      "tags": [
+        "esta"
+      ],
+      "note": "está + nublado, despejado, soleado, nevando"
+    },
+    {
+      "id": "w17",
+      "blank": "El cielo está azul y no hay nubes. Está ___.",
+      "es": "El cielo está azul y no hay nubes. Está despejado.",
+      "uk": "Небо синє, і хмар немає. Ясно.",
+      "options": [
+        "despejado",
+        "nublado",
+        "nevando"
+      ],
+      "answer": "despejado",
+      "tags": [
+        "esta"
+      ],
+      "note": "despejado — ясно, без хмар"
+    },
+    {
+      "id": "w18",
+      "blank": "El cielo está gris y no se ve el sol. Está ___.",
+      "es": "El cielo está gris y no se ve el sol. Está nublado.",
+      "uk": "Небо сіре, і сонця не видно. Хмарно.",
+      "options": [
+        "nublado",
+        "despejado",
+        "soleado"
+      ],
+      "answer": "nublado",
+      "tags": [
+        "esta"
+      ],
+      "note": "nublado — хмарно, небо в хмарах"
+    },
+    {
+      "id": "w19",
+      "blank": "Hace mucho sol hoy. Está ___.",
+      "es": "Hace mucho sol hoy. Está soleado.",
+      "uk": "Сьогодні багато сонця. Сонячно.",
+      "options": [
+        "soleado",
+        "nublado",
+        "nevando"
+      ],
+      "answer": "soleado",
+      "tags": [
+        "esta"
+      ],
+      "note": "soleado — сонячно, багато сонця"
+    },
+    {
+      "id": "w20",
+      "blank": "Hace frío y cae nieve del cielo. Está ___.",
+      "es": "Hace frío y cae nieve del cielo. Está nevando.",
+      "uk": "Холодно, і з неба падає сніг. Іде сніг.",
+      "options": [
+        "nevando",
+        "lloviendo",
+        "despejado"
+      ],
+      "answer": "nevando",
+      "tags": [
+        "esta"
+      ],
+      "note": "nevando — іде сніг просто зараз"
+    },
+    {
+      "id": "w21",
+      "blank": "Mira por la ventana: ahora mismo ___.",
+      "es": "Mira por la ventana: ahora mismo está lloviendo.",
+      "uk": "Глянь у вікно: просто зараз іде дощ.",
+      "options": [
+        "llueve",
+        "está lloviendo"
+      ],
+      "answer": "está lloviendo",
+      "tags": [
+        "ahora"
+      ],
+      "note": "«ahora mismo» — це зараз → está lloviendo"
+    },
+    {
+      "id": "w22",
+      "blank": "En Londres ___ casi todos los días.",
+      "es": "En Londres llueve casi todos los días.",
+      "uk": "У Лондоні дощ іде майже щодня.",
+      "options": [
+        "llueve",
+        "está lloviendo"
+      ],
+      "answer": "llueve",
+      "tags": [
+        "ahora"
+      ],
+      "note": "«casi todos los días» — взагалі → llueve"
+    },
+    {
+      "id": "w23",
+      "blank": "En este momento ___ en la montaña: ¡todo está blanco!",
+      "es": "En este momento está nevando en la montaña: ¡todo está blanco!",
+      "uk": "Зараз у горах іде сніг: усе біле!",
+      "options": [
+        "nieva",
+        "está nevando"
+      ],
+      "answer": "está nevando",
+      "tags": [
+        "ahora"
+      ],
+      "note": "«en este momento» — це зараз → está nevando"
+    },
+    {
+      "id": "w24",
+      "blank": "En los Pirineos ___ mucho en invierno.",
+      "es": "En los Pirineos nieva mucho en invierno.",
+      "uk": "У Піренеях узимку багато сніжить.",
+      "options": [
+        "nieva",
+        "está nevando"
+      ],
+      "answer": "nieva",
+      "tags": [
+        "ahora"
+      ],
+      "note": "«en invierno» — взагалі → nieva"
+    },
+    {
+      "id": "w25",
+      "blank": "Llevad un paraguas, porque en este momento ___ fuerte.",
+      "es": "Llevad un paraguas, porque en este momento está lloviendo fuerte.",
+      "uk": "Візьміть парасольку, бо зараз сильно йде дощ.",
+      "options": [
+        "llueve",
+        "está lloviendo"
+      ],
+      "answer": "está lloviendo",
+      "tags": [
+        "ahora"
+      ],
+      "note": "«en este momento» — це зараз → está lloviendo"
+    },
+    {
+      "id": "w26",
+      "blank": "En Suecia, en enero, la temperatura es de 5 grados ___ cero.",
+      "es": "En Suecia, en enero, la temperatura es de 5 grados bajo cero.",
+      "uk": "У Швеції в січні температура 5 градусів нижче нуля.",
+      "options": [
+        "bajo",
+        "sobre"
+      ],
+      "answer": "bajo",
+      "tags": [
+        "cero"
+      ],
+      "note": "bajo cero — нижче нуля, sobre cero — вище нуля"
+    },
+    {
+      "id": "w27",
+      "blank": "En Egipto, en julio, estamos a 40 grados ___ cero.",
+      "es": "En Egipto, en julio, estamos a 40 grados sobre cero.",
+      "uk": "У Єгипті в липні 40 градусів вище нуля.",
+      "options": [
+        "bajo",
+        "sobre"
+      ],
+      "answer": "sobre",
+      "tags": [
+        "cero"
+      ],
+      "note": "bajo cero — нижче нуля, sobre cero — вище нуля"
+    },
+    {
+      "id": "w28",
+      "blank": "Hace muchísimo frío: estamos a 10 grados ___ cero.",
+      "es": "Hace muchísimo frío: estamos a 10 grados bajo cero.",
+      "uk": "Страшенно холодно: 10 градусів нижче нуля.",
+      "options": [
+        "bajo",
+        "sobre"
+      ],
+      "answer": "bajo",
+      "tags": [
+        "cero"
+      ],
+      "note": "bajo cero — нижче нуля, sobre cero — вище нуля"
+    },
+    {
+      "id": "w29",
+      "blank": "En Australia, en verano, estamos a 30 grados ___ cero.",
+      "es": "En Australia, en verano, estamos a 30 grados sobre cero.",
+      "uk": "В Австралії влітку 30 градусів вище нуля.",
+      "options": [
+        "bajo",
+        "sobre"
+      ],
+      "answer": "sobre",
+      "tags": [
+        "cero"
+      ],
+      "note": "bajo cero — нижче нуля, sobre cero — вище нуля"
+    },
+    {
+      "id": "w30",
+      "blank": "En ___ hace mucho calor y vamos a la playa.",
+      "es": "En verano hace mucho calor y vamos a la playa.",
+      "uk": "Влітку дуже спекотно, і ми їдемо на пляж.",
+      "options": [
+        "verano",
+        "invierno",
+        "otoño"
+      ],
+      "answer": "verano",
+      "tags": [
+        "estacion"
+      ],
+      "note": "пори року: primavera, verano, otoño, invierno"
+    },
+    {
+      "id": "w31",
+      "blank": "En ___ nieva y hace mucho frío en las montañas de España.",
+      "es": "En invierno nieva y hace mucho frío en las montañas de España.",
+      "uk": "Взимку в горах Іспанії сніжить і дуже холодно.",
+      "options": [
+        "invierno",
+        "verano",
+        "primavera"
+      ],
+      "answer": "invierno",
+      "tags": [
+        "estacion"
+      ],
+      "note": "пори року: primavera, verano, otoño, invierno"
+    },
+    {
+      "id": "w32",
+      "blank": "En ___ hace buen tiempo, ni frío ni calor, y hay flores.",
+      "es": "En primavera hace buen tiempo, ni frío ni calor, y hay flores.",
+      "uk": "Навесні гарна погода, ні холодно, ні спекотно, і є квіти.",
+      "options": [
+        "primavera",
+        "verano",
+        "invierno"
+      ],
+      "answer": "primavera",
+      "tags": [
+        "estacion"
+      ],
+      "note": "пори року: primavera, verano, otoño, invierno"
+    },
+    {
+      "id": "w33",
+      "blank": "En ___ las hojas de los árboles se ponen amarillas.",
+      "es": "En otoño las hojas de los árboles se ponen amarillas.",
+      "uk": "Восени листя дерев жовтіє.",
+      "options": [
+        "otoño",
+        "primavera",
+        "verano"
+      ],
+      "answer": "otoño",
+      "tags": [
+        "estacion"
+      ],
+      "note": "пори року: primavera, verano, otoño, invierno"
+    },
+    {
+      "id": "w34",
+      "blank": "Diciembre, enero y febrero son los meses de ___ en España.",
+      "es": "Diciembre, enero y febrero son los meses de invierno en España.",
+      "uk": "Грудень, січень і лютий — місяці зими в Іспанії.",
+      "options": [
+        "invierno",
+        "verano",
+        "otoño"
+      ],
+      "answer": "invierno",
+      "tags": [
+        "estacion"
+      ],
+      "note": "пори року: primavera, verano, otoño, invierno"
+    },
+    {
+      "id": "w35",
+      "blank": "Hace mucho frío: llevo un ___ y guantes.",
+      "es": "Hace mucho frío: llevo un abrigo y guantes.",
+      "uk": "Дуже холодно: я вдягаю пальто й рукавиці.",
+      "options": [
+        "abrigo",
+        "paraguas",
+        "playa"
+      ],
+      "answer": "abrigo",
+      "tags": [
+        "ropa"
+      ],
+      "note": "що взяти чи вдягти за погодою"
+    },
+    {
+      "id": "w36",
+      "blank": "Está lloviendo: llevo un ___.",
+      "es": "Está lloviendo: llevo un paraguas.",
+      "uk": "Іде дощ: я беру парасольку.",
+      "options": [
+        "paraguas",
+        "abrigo",
+        "playa"
+      ],
+      "answer": "paraguas",
+      "tags": [
+        "ropa"
+      ],
+      "note": "що взяти чи вдягти за погодою"
+    }
+  ]
+}

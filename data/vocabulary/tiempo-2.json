@@ -1,0 +1,202 @@
+{
+  "id": "tiempo-2",
+  "title": "El tiempo (2) — слова з уроку",
+  "description": "Слова з уроку про погоду: стан неба, дощ і сніг зараз, температура, клімат, одяг і заняття за погодою",
+  "added_at": "2026-12-22T09:15:00+02:00",
+  "groups": [
+    {
+      "id": "cielo",
+      "title": "Небо, опади й прогноз",
+      "emoji": "⛅",
+      "words": [
+        {
+          "spanish": "está nublado",
+          "pronunciation": "естА нублАдо",
+          "ukrainian": "хмарно",
+          "part_of_speech": "phrase",
+          "emoji": "☁️",
+          "sound_association": "«нублАдо» → «НУБ» у грі нічого не бачить — так і небо в хмарах: хмарно",
+          "example_es": "Hoy está nublado y parece que va a llover.",
+          "example_uk": "Сьогодні хмарно, і схоже, що піде дощ."
+        },
+        {
+          "spanish": "está despejado",
+          "pronunciation": "естА деспехАдо",
+          "ukrainian": "ясно, без хмар",
+          "part_of_speech": "phrase",
+          "emoji": "🌤️",
+          "sound_association": "«деспехАдо» → «ДИСПЕТЧЕР» бачить чисте небо: ясно, літаки можуть летіти",
+          "example_es": "Después de la lluvia, el cielo está despejado.",
+          "example_uk": "Після дощу небо ясне."
+        },
+        {
+          "spanish": "está soleado",
+          "pronunciation": "естА солеАдо",
+          "ukrainian": "сонячно",
+          "part_of_speech": "phrase",
+          "emoji": "🌞",
+          "sound_association": "«солеАдо» → «СОЛО»: сонце соло на небі, без хмар — сонячно",
+          "example_es": "Hoy está soleado, ¡vamos a la playa!",
+          "example_uk": "Сьогодні сонячно, ходімо на пляж!"
+        },
+        {
+          "spanish": "la niebla",
+          "pronunciation": "ла ньЄбла",
+          "ukrainian": "туман",
+          "part_of_speech": "noun",
+          "emoji": "🌫️",
+          "sound_association": "«ньЄбла» → «НЕБО»: небо зникло в тумані, нічого не видно",
+          "example_es": "Hay mucha niebla y no se ve la montaña.",
+          "example_uk": "Густий туман, і гори не видно."
+        },
+        {
+          "spanish": "llueve",
+          "pronunciation": "льЮве",
+          "ukrainian": "йде дощ",
+          "part_of_speech": "phrase",
+          "emoji": "☔",
+          "sound_association": "«льЮве» → «ЛЛЄ»: ллє як із відра — іде дощ",
+          "example_es": "En Londres llueve casi todos los días.",
+          "example_uk": "У Лондоні дощ іде майже щодня."
+        },
+        {
+          "spanish": "está lloviendo",
+          "pronunciation": "естА льовьЕндо",
+          "ukrainian": "іде дощ (зараз)",
+          "part_of_speech": "phrase",
+          "emoji": "🌧️",
+          "sound_association": "«льовьЕндо» → «ЛИВЕНЬ»: просто зараз ллє ливень",
+          "example_es": "Llevad un paraguas, porque está lloviendo.",
+          "example_uk": "Візьміть парасольку, бо йде дощ."
+        },
+        {
+          "spanish": "nieva",
+          "pronunciation": "ньЄва",
+          "ukrainian": "йде сніг",
+          "part_of_speech": "phrase",
+          "emoji": "🌨️",
+          "sound_association": "«ньЄва» → «НЕВА»: Нева замерзла, і сніжить — іде сніг",
+          "example_es": "En los Pirineos nieva mucho en invierno.",
+          "example_uk": "У Піренеях узимку багато сніжить."
+        },
+        {
+          "spanish": "está nevando",
+          "pronunciation": "естА невАндо",
+          "ukrainian": "іде сніг (зараз)",
+          "part_of_speech": "phrase",
+          "emoji": "❄️",
+          "sound_association": "«невАндо» → «НЕВА»: Нева замерзла, і сніжить — іде сніг",
+          "example_es": "En la montaña está nevando.",
+          "example_uk": "У горах іде сніг."
+        },
+        {
+          "spanish": "el pronóstico del tiempo",
+          "pronunciation": "ель пронОстіко дель тьЄмпо",
+          "ukrainian": "прогноз погоди",
+          "part_of_speech": "noun",
+          "emoji": "📺",
+          "sound_association": "«пронОстіко» — те саме слово, що «прогноз»",
+          "example_es": "El pronóstico del tiempo dice que mañana hace sol.",
+          "example_uk": "Прогноз погоди каже, що завтра буде сонячно."
+        }
+      ]
+    },
+    {
+      "id": "clima",
+      "title": "Температура, клімат і заняття",
+      "emoji": "🧥",
+      "words": [
+        {
+          "spanish": "bajo cero",
+          "pronunciation": "бАхо сЕро",
+          "ukrainian": "нижче нуля",
+          "part_of_speech": "phrase",
+          "emoji": "🥶",
+          "sound_association": "«бАхо» → «БАХ!» — і температура впала нижче нуля",
+          "example_es": "Hace mucho frío: estamos a 10 grados bajo cero.",
+          "example_uk": "Дуже холодно: 10 градусів нижче нуля."
+        },
+        {
+          "spanish": "sobre cero",
+          "pronunciation": "сОбре сЕро",
+          "ukrainian": "вище нуля",
+          "part_of_speech": "phrase",
+          "emoji": "🌡️",
+          "sound_association": "«сОбре» → «СОБОР» стоїть на горі, вище нуля: над нулем",
+          "example_es": "En Egipto, en julio, estamos a 40 grados sobre cero.",
+          "example_uk": "У Єгипті в липні 40 градусів вище нуля."
+        },
+        {
+          "spanish": "el clima",
+          "pronunciation": "ель клІма",
+          "ukrainian": "клімат",
+          "part_of_speech": "noun",
+          "emoji": "🌍",
+          "sound_association": "«клІма» — те саме слово, що «клімат»",
+          "example_es": "El clima de España es cálido.",
+          "example_uk": "Клімат Іспанії теплий."
+        },
+        {
+          "spanish": "la región",
+          "pronunciation": "ла рехьйОн",
+          "ukrainian": "регіон, область",
+          "part_of_speech": "noun",
+          "emoji": "🗺️",
+          "sound_association": "«рехьйОн» — те саме слово, що «регіон»",
+          "example_es": "¿Qué tiempo hace en cada región de España?",
+          "example_uk": "Яка погода в кожному регіоні Іспанії?"
+        },
+        {
+          "spanish": "cálido/a",
+          "pronunciation": "кАлідо",
+          "ukrainian": "теплий (про клімат, місце)",
+          "part_of_speech": "adjective",
+          "emoji": "🔆",
+          "sound_association": "«кАлідо» → «КАЛОРІЇ» = тепло: теплий",
+          "example_es": "Prefiero un lugar más cálido.",
+          "example_uk": "Я волію тепліше місце."
+        },
+        {
+          "spanish": "esquiar",
+          "pronunciation": "ескіАр",
+          "ukrainian": "кататися на лижах",
+          "part_of_speech": "verb",
+          "emoji": "⛷️",
+          "sound_association": "«ескіАр» → «СКІ» (англ. ski): кататися на лижах. Форма: esquío",
+          "example_es": "Me gusta esquiar en invierno.",
+          "example_uk": "Я люблю кататися на лижах узимку."
+        },
+        {
+          "spanish": "tomar el sol",
+          "pronunciation": "томАр ель соль",
+          "ukrainian": "засмагати, гріти на сонці",
+          "part_of_speech": "verb",
+          "emoji": "🕶️",
+          "sound_association": "«томАр» → «ТОМАТ» червоніє на сонці: засмагати",
+          "example_es": "Cuando hace buen tiempo, me gusta tomar el sol.",
+          "example_uk": "Коли гарна погода, я люблю засмагати."
+        },
+        {
+          "spanish": "el abrigo",
+          "pronunciation": "ель абрІго",
+          "ukrainian": "пальто, верхній одяг",
+          "part_of_speech": "noun",
+          "emoji": "🧥",
+          "sound_association": "«абрІго» → «А, БРР, іду!» — холодно, вдягаю пальто",
+          "example_es": "Hace frío: lleva abrigo y guantes.",
+          "example_uk": "Холодно: вдягни пальто й рукавиці."
+        },
+        {
+          "spanish": "odiar",
+          "pronunciation": "одьЯр",
+          "ukrainian": "ненавидіти",
+          "part_of_speech": "verb",
+          "emoji": "😤",
+          "sound_association": "«одьЯр» → «ОДІОЗНИЙ»: ненавидіти",
+          "example_es": "Odio el frío porque tengo que llevar mucha ropa.",
+          "example_uk": "Я ненавиджу холод, бо треба вдягати багато одягу."
+        }
+      ]
+    }
+  ]
+}

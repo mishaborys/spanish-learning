@@ -312,3 +312,46 @@ test("характер: відповідь відповідає правилу, 
     assert.ok(!(opts.includes("muy") && opts.includes("bastante")), `${s.id}: muy і bastante разом`);
   }
 });
+
+// ─── Колода «El tiempo (2)»: hace, hay, está ──────────────────────────────────
+
+const tiempo = loadSentenceDeck("el-tiempo-2")!;
+
+test("колода погоди — вибір, підключена до своєї теми", () => {
+  assert.equal(tiempo.kind, "choice");
+  assert.equal(sentenceDeckForTopic("el-tiempo-2")?.id, "el-tiempo-2");
+  assert.equal(new Set(tiempo.sentences.map(s => s.id)).size, tiempo.sentences.length);
+  assert.ok(tiempo.sentences.length >= 30);
+});
+
+test("погода: один пропуск, відповідь серед варіантів, es = пропуск + відповідь, кожне правило тренується", () => {
+  for (const s of tiempo.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.ok(s.options!.includes(s.answer!), `${s.id}: відповіді немає серед варіантів`);
+    assert.equal(new Set(s.options).size, s.options!.length, `${s.id}: варіанти повторюються`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    for (const t of s.tags ?? []) assert.ok(tiempo.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+  for (const tag of ["hace", "hay", "esta", "ahora", "cero", "estacion", "ropa"]) {
+    assert.ok(tiempo.sentences.filter(s => s.tags?.includes(tag)).length >= 2, `${tag}: замало питань`);
+  }
+});
+
+test("погода: відповідь відповідає правилу; зараз/взагалі видно з підказки; hace і hay разом лише без неоднозначних слів", () => {
+  for (const s of tiempo.sentences) {
+    const tag = s.tags![0];
+    if (tag === "hace") assert.match(s.answer!, /^hace$/i, s.id);
+    if (tag === "hay") assert.match(s.answer!, /^hay$/i, s.id);
+    if (tag === "cero") assert.match(s.answer!, /^(bajo|sobre)$/, s.id);
+    if (tag === "ahora") {
+      const now = /ahora|en este momento/i.test(s.blank!);
+      assert.equal(/^está (lloviendo|nevando)$/.test(s.answer!), now, `${s.id}: «зараз» у питанні й відповідь estar + -ando не збігаються`);
+    }
+    // і hace viento, і hay viento правильні — тому viento з обома варіантами разом не питаємо
+    const opts = s.options!.map(o => o.toLowerCase());
+    if (/viento/.test(s.blank!)) assert.ok(!(opts.includes("hace") && opts.includes("hay")), `${s.id}: viento — обидва можливі`);
+    // hay sol у розмові трапляється — тому sol питаємо лише без hay серед варіантів
+    if (/\bsol\b/.test(s.blank!) && s.answer!.toLowerCase() === "hace") assert.ok(!opts.includes("hay"), `${s.id}: hay sol — спірно`);
+  }
+});
