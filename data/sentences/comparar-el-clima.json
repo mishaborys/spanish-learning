@@ -1,0 +1,571 @@
+{
+  "id": "comparar-el-clima",
+  "kind": "choice",
+  "title": "más, menos, tan — порівнюємо клімат",
+  "intro": "Обери слово чи форму, яка підходить: más, menos чи tan, que чи como, більше чи менше з іменниками й правильна форма прикметника.",
+  "rules": {
+    "mas": "más / menos + прикметник + que",
+    "tan": "tan + прикметник + como",
+    "que": "que чи como",
+    "sust": "más / menos + іменник + que",
+    "gen": "прикметник узгоджується"
+  },
+  "sentences": [
+    {
+      "id": "c01",
+      "blank": "España es ___ cálida que Ucrania.",
+      "es": "España es más cálida que Ucrania.",
+      "uk": "Іспанія тепліша за Україну.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "más + прикметник + que: Іспанія тепліша"
+    },
+    {
+      "id": "c02",
+      "blank": "Ucrania es ___ cálida que España.",
+      "es": "Ucrania es menos cálida que España.",
+      "uk": "Україна менш тепла, ніж Іспанія.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "menos",
+      "tags": [
+        "mas"
+      ],
+      "note": "menos + прикметник + que: Україна менш тепла"
+    },
+    {
+      "id": "c03",
+      "blank": "En Sevilla el verano es ___ caluroso que en Lviv.",
+      "es": "En Sevilla el verano es más caluroso que en Lviv.",
+      "uk": "У Севільї літо спекотніше, ніж у Львові.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "Севілья спекотніша → más"
+    },
+    {
+      "id": "c04",
+      "blank": "En Lviv el verano es ___ caluroso que en Sevilla.",
+      "es": "En Lviv el verano es menos caluroso que en Sevilla.",
+      "uk": "У Львові літо менш спекотне, ніж у Севільї.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "menos",
+      "tags": [
+        "mas"
+      ],
+      "note": "Львів менш спекотний → menos"
+    },
+    {
+      "id": "c05",
+      "blank": "En Ucrania el invierno es ___ frío que en el sur de España.",
+      "es": "En Ucrania el invierno es más frío que en el sur de España.",
+      "uk": "В Україні зима холодніша, ніж на півдні Іспанії.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "Україна холодніша → más"
+    },
+    {
+      "id": "c06",
+      "blank": "En el sur de España el invierno es ___ frío que en Ucrania.",
+      "es": "En el sur de España el invierno es menos frío que en Ucrania.",
+      "uk": "На півдні Іспанії зима менш холодна, ніж в Україні.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "menos",
+      "tags": [
+        "mas"
+      ],
+      "note": "Південь Іспанії менш холодний → menos"
+    },
+    {
+      "id": "c07",
+      "blank": "El Polo Norte es ___ frío que el Caribe.",
+      "es": "El Polo Norte es más frío que el Caribe.",
+      "uk": "Північний полюс холодніший за Карибське море.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "Полюс холодніший → más"
+    },
+    {
+      "id": "c08",
+      "blank": "El desierto es ___ húmedo que la selva.",
+      "es": "El desierto es menos húmedo que la selva.",
+      "uk": "Пустеля менш волога, ніж джунглі.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "menos",
+      "tags": [
+        "mas"
+      ],
+      "note": "Пустеля суха → menos húmedo"
+    },
+    {
+      "id": "c09",
+      "blank": "El norte de España es ___ húmedo que el interior.",
+      "es": "El norte de España es más húmedo que el interior.",
+      "uk": "Північ Іспанії вологіша за внутрішні райони.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "Північ вологіша → más húmedo"
+    },
+    {
+      "id": "c10",
+      "blank": "Las zonas mediterráneas son ___ secas que el norte.",
+      "es": "Las zonas mediterráneas son más secas que el norte.",
+      "uk": "Середземноморські райони сухіші за північ.",
+      "options": [
+        "más",
+        "menos"
+      ],
+      "answer": "más",
+      "tags": [
+        "mas"
+      ],
+      "note": "Середземномор'я сухіше → más seco"
+    },
+    {
+      "id": "c11",
+      "blank": "Madrid no es ___ frío como Kyiv.",
+      "es": "Madrid no es tan frío como Kyiv.",
+      "uk": "Мадрид не такий холодний, як Київ.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "tan + прикметник + como: «не такий… як»"
+    },
+    {
+      "id": "c12",
+      "blank": "La primavera es ___ agradable como el otoño.",
+      "es": "La primavera es tan agradable como el otoño.",
+      "uk": "Весна така ж приємна, як осінь.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "tan + прикметник + como: однаково"
+    },
+    {
+      "id": "c13",
+      "blank": "En octubre Valencia es ___ cálida como Sevilla.",
+      "es": "En octubre Valencia es tan cálida como Sevilla.",
+      "uk": "У жовтні Валенсія така ж тепла, як Севілья.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "після tan — como: «така ж, як»"
+    },
+    {
+      "id": "c14",
+      "blank": "Kyiv no es ___ húmedo como Londres.",
+      "es": "Kyiv no es tan húmedo como Londres.",
+      "uk": "Київ не такий вологий, як Лондон.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "tan + прикметник + como"
+    },
+    {
+      "id": "c15",
+      "blank": "En mi ciudad el verano es ___ caluroso como en Madrid.",
+      "es": "En mi ciudad el verano es tan caluroso como en Madrid.",
+      "uk": "У моєму місті літо таке ж спекотне, як у Мадриді.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "tan + прикметник + como"
+    },
+    {
+      "id": "c16",
+      "blank": "Hoy el viento no es ___ fuerte como ayer.",
+      "es": "Hoy el viento no es tan fuerte como ayer.",
+      "uk": "Сьогодні вітер не такий сильний, як учора.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "tan",
+      "tags": [
+        "tan"
+      ],
+      "note": "tan + прикметник + como"
+    },
+    {
+      "id": "c17",
+      "blank": "El invierno es más largo ___ el verano.",
+      "es": "El invierno es más largo que el verano.",
+      "uk": "Зима довша за літо.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "que",
+      "tags": [
+        "que"
+      ],
+      "note": "після más — que"
+    },
+    {
+      "id": "c18",
+      "blank": "En España hace menos frío ___ en Ucrania.",
+      "es": "En España hace menos frío que en Ucrania.",
+      "uk": "В Іспанії менш холодно, ніж в Україні.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "que",
+      "tags": [
+        "que"
+      ],
+      "note": "після menos — que"
+    },
+    {
+      "id": "c19",
+      "blank": "Sevilla es más seca ___ Lviv.",
+      "es": "Sevilla es más seca que Lviv.",
+      "uk": "Севілья сухіша за Львів.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "que",
+      "tags": [
+        "que"
+      ],
+      "note": "після más — que"
+    },
+    {
+      "id": "c20",
+      "blank": "La montaña es más fría ___ la costa.",
+      "es": "La montaña es más fría que la costa.",
+      "uk": "Гори холодніші за узбережжя.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "que",
+      "tags": [
+        "que"
+      ],
+      "note": "після más — que"
+    },
+    {
+      "id": "c21",
+      "blank": "Madrid no es tan frío ___ Kyiv.",
+      "es": "Madrid no es tan frío como Kyiv.",
+      "uk": "Мадрид не такий холодний, як Київ.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "como",
+      "tags": [
+        "que"
+      ],
+      "note": "після tan — como"
+    },
+    {
+      "id": "c22",
+      "blank": "La primavera es tan agradable ___ el otoño.",
+      "es": "La primavera es tan agradable como el otoño.",
+      "uk": "Весна така ж приємна, як осінь.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "como",
+      "tags": [
+        "que"
+      ],
+      "note": "після tan — como"
+    },
+    {
+      "id": "c23",
+      "blank": "Mi ciudad es tan fría ___ Kyiv.",
+      "es": "Mi ciudad es tan fría como Kyiv.",
+      "uk": "Моє місто таке ж холодне, як Київ.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "como",
+      "tags": [
+        "que"
+      ],
+      "note": "після tan — como"
+    },
+    {
+      "id": "c24",
+      "blank": "En Valencia el invierno es tan suave ___ en Sevilla.",
+      "es": "En Valencia el invierno es tan suave como en Sevilla.",
+      "uk": "У Валенсії зима така ж м'яка, як у Севільї.",
+      "options": [
+        "que",
+        "como"
+      ],
+      "answer": "como",
+      "tags": [
+        "que"
+      ],
+      "note": "після tan — como"
+    },
+    {
+      "id": "c25",
+      "blank": "En España hay ___ sol que en Ucrania.",
+      "es": "En España hay más sol que en Ucrania.",
+      "uk": "В Іспанії більше сонця, ніж в Україні.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "más",
+      "tags": [
+        "sust"
+      ],
+      "note": "más + іменник + que; tan перед іменником не ставимо"
+    },
+    {
+      "id": "c26",
+      "blank": "En Ucrania hay ___ nieve que en el sur de España.",
+      "es": "En Ucrania hay más nieve que en el sur de España.",
+      "uk": "В Україні більше снігу, ніж на півдні Іспанії.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "más",
+      "tags": [
+        "sust"
+      ],
+      "note": "más + іменник + que"
+    },
+    {
+      "id": "c27",
+      "blank": "En el sur de España hay ___ nieve que en Ucrania.",
+      "es": "En el sur de España hay menos nieve que en Ucrania.",
+      "uk": "На півдні Іспанії менше снігу, ніж в Україні.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "menos",
+      "tags": [
+        "sust"
+      ],
+      "note": "menos + іменник + que"
+    },
+    {
+      "id": "c28",
+      "blank": "En el norte de España hay ___ lluvia que en Sevilla.",
+      "es": "En el norte de España hay más lluvia que en Sevilla.",
+      "uk": "На півночі Іспанії більше дощів, ніж у Севільї.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "más",
+      "tags": [
+        "sust"
+      ],
+      "note": "más + іменник + que"
+    },
+    {
+      "id": "c29",
+      "blank": "En Lviv hay ___ días de sol que en Sevilla.",
+      "es": "En Lviv hay menos días de sol que en Sevilla.",
+      "uk": "У Львові менше сонячних днів, ніж у Севільї.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "menos",
+      "tags": [
+        "sust"
+      ],
+      "note": "menos + іменник + que"
+    },
+    {
+      "id": "c30",
+      "blank": "En las montañas hay ___ nieve que en la costa.",
+      "es": "En las montañas hay más nieve que en la costa.",
+      "uk": "У горах більше снігу, ніж на узбережжі.",
+      "options": [
+        "más",
+        "menos",
+        "tan"
+      ],
+      "answer": "más",
+      "tags": [
+        "sust"
+      ],
+      "note": "más + іменник + que"
+    },
+    {
+      "id": "c31",
+      "blank": "La costa es más ___ que la montaña.",
+      "es": "La costa es más cálida que la montaña.",
+      "uk": "Узбережжя тепліше за гори.",
+      "options": [
+        "cálida",
+        "cálido",
+        "cálidas"
+      ],
+      "answer": "cálida",
+      "tags": [
+        "gen"
+      ],
+      "note": "la costa — жін. рід, однина → cálida"
+    },
+    {
+      "id": "c32",
+      "blank": "El verano es más ___ que el invierno.",
+      "es": "El verano es más largo que el invierno.",
+      "uk": "Літо довше за зиму.",
+      "options": [
+        "largo",
+        "larga",
+        "largos"
+      ],
+      "answer": "largo",
+      "tags": [
+        "gen"
+      ],
+      "note": "el verano — чол. рід, однина → largo"
+    },
+    {
+      "id": "c33",
+      "blank": "Los inviernos en Ucrania son más ___ que en España.",
+      "es": "Los inviernos en Ucrania son más fríos que en España.",
+      "uk": "Зими в Україні холодніші, ніж в Іспанії.",
+      "options": [
+        "frío",
+        "fríos",
+        "fría"
+      ],
+      "answer": "fríos",
+      "tags": [
+        "gen"
+      ],
+      "note": "los inviernos — чол. рід, множина → fríos"
+    },
+    {
+      "id": "c34",
+      "blank": "Las temperaturas en el norte son más ___ que en el sur.",
+      "es": "Las temperaturas en el norte son más suaves que en el sur.",
+      "uk": "Температури на півночі м'якші, ніж на півдні.",
+      "options": [
+        "suave",
+        "suaves"
+      ],
+      "answer": "suaves",
+      "tags": [
+        "gen"
+      ],
+      "note": "las temperaturas — множина → suaves (прикметник на -e)"
+    },
+    {
+      "id": "c35",
+      "blank": "El clima de Sevilla es más ___ que el de Lviv.",
+      "es": "El clima de Sevilla es más seco que el de Lviv.",
+      "uk": "Клімат Севільї сухіший за клімат Львова.",
+      "options": [
+        "seco",
+        "seca",
+        "secos"
+      ],
+      "answer": "seco",
+      "tags": [
+        "gen"
+      ],
+      "note": "el clima — чол. рід, однина → seco"
+    },
+    {
+      "id": "c36",
+      "blank": "La primavera es más ___ que el invierno.",
+      "es": "La primavera es más agradable que el invierno.",
+      "uk": "Весна приємніша за зиму.",
+      "options": [
+        "agradable",
+        "agradables"
+      ],
+      "answer": "agradable",
+      "tags": [
+        "gen"
+      ],
+      "note": "la primavera — однина → agradable (на -e однакова для обох родів)"
+    }
+  ]
+}

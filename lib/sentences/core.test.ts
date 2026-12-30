@@ -355,3 +355,39 @@ test("погода: відповідь відповідає правилу; за
     if (/\bsol\b/.test(s.blank!) && s.answer!.toLowerCase() === "hace") assert.ok(!opts.includes("hay"), `${s.id}: hay sol — спірно`);
   }
 });
+
+// ─── Колода «Comparar el clima»: más / menos / tan ───────────────────────────
+
+const clima = loadSentenceDeck("comparar-el-clima")!;
+
+test("колода порівнянь — вибір, підключена до своєї теми", () => {
+  assert.equal(clima.kind, "choice");
+  assert.equal(sentenceDeckForTopic("comparar-el-clima")?.id, "comparar-el-clima");
+  assert.equal(new Set(clima.sentences.map(s => s.id)).size, clima.sentences.length);
+  assert.ok(clima.sentences.length >= 30);
+});
+
+test("порівняння: один пропуск, відповідь серед варіантів, es = пропуск + відповідь, кожне правило тренується", () => {
+  for (const s of clima.sentences) {
+    assert.equal(s.blank!.split("___").length, 2, `${s.id}: має бути один пропуск`);
+    assert.ok(s.options!.includes(s.answer!), `${s.id}: відповіді немає серед варіантів`);
+    assert.equal(new Set(s.options).size, s.options!.length, `${s.id}: варіанти повторюються`);
+    assert.equal(s.es, s.blank!.replace("___", s.answer!), `${s.id}: es не збігається з пропуском і відповіддю`);
+    assert.ok(s.uk.trim() && s.note?.trim(), `${s.id}: немає перекладу чи пояснення`);
+    for (const t of s.tags ?? []) assert.ok(clima.rules![t], `${s.id}: немає підпису правила ${t}`);
+  }
+  for (const tag of ["mas", "tan", "que", "sust", "gen"]) {
+    assert.ok(clima.sentences.filter(s => s.tags?.includes(tag)).length >= 4, `${tag}: замало питань`);
+  }
+});
+
+test("порівняння: tan — з como, más/menos — з que, перед іменником tan не відповідь", () => {
+  for (const s of clima.sentences) {
+    const a = s.answer!;
+    if (a === "tan") assert.match(s.es, /\btan \S+ como\b/, `${s.id}: tan без como`);
+    if (a === "como") assert.match(s.es, /\btan \S+ como\b/, `${s.id}: como без tan`);
+    if (a === "más" || a === "menos") assert.match(s.es, /\b(más|menos) .*\bque\b/, `${s.id}: más/menos без que`);
+    if (a === "que") assert.match(s.es, /\b(más|menos) \S+ que\b/, `${s.id}: que без más/menos`);
+    if (s.tags![0] === "sust") assert.ok(["más", "menos"].includes(a), `${s.id}: з іменником лише más / menos`);
+  }
+});

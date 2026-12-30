@@ -1,0 +1,242 @@
+{
+  "id": "clima-espana-ucrania",
+  "title": "Clima de España y Ucrania — слова з уроку",
+  "description": "Слова з уроку про порівняння клімату: який клімат, опади й місця, слова з тексту й завдань",
+  "added_at": "2026-12-30T12:43:00+02:00",
+  "groups": [
+    {
+      "id": "clima",
+      "title": "Який клімат",
+      "emoji": "🌡️",
+      "words": [
+        {
+          "spanish": "caluroso/a",
+          "pronunciation": "калурОсо/са",
+          "ukrainian": "спекотний",
+          "part_of_speech": "adjective",
+          "emoji": "🥵",
+          "sound_association": "корінь calor — як у «калорія» (тепло): calor + oso = «повний спеки»",
+          "example_es": "En Sevilla los veranos son muy calurosos y secos.",
+          "example_uk": "У Севільї літо дуже спекотне й сухе."
+        },
+        {
+          "spanish": "seco/a",
+          "pronunciation": "сЕко/ка",
+          "ukrainian": "сухий",
+          "part_of_speech": "adjective",
+          "emoji": "🏜️",
+          "sound_association": "«сЕко» звучить як «сУхо» — сухий",
+          "example_es": "Muchas zonas mediterráneas son más secas que el norte.",
+          "example_uk": "Багато середземноморських районів сухіші за північ."
+        },
+        {
+          "spanish": "húmedo/a",
+          "pronunciation": "Умедо/да",
+          "ukrainian": "вологий",
+          "part_of_speech": "adjective",
+          "emoji": "💧",
+          "sound_association": "те саме слово, що англ. humid — вологий (h не читається)",
+          "example_es": "El norte de España es más húmedo y fresco.",
+          "example_uk": "Північ Іспанії вологіша й прохолодніша."
+        },
+        {
+          "spanish": "templado/a",
+          "pronunciation": "темплАдо/да",
+          "ukrainian": "помірний",
+          "part_of_speech": "adjective",
+          "emoji": "🌤️",
+          "sound_association": "корінь temp- як у «ТЕМПература»: не гаряче й не холодне, помірна температура",
+          "example_es": "En Ucrania predomina un clima continental templado.",
+          "example_uk": "В Україні переважає помірний континентальний клімат."
+        },
+        {
+          "spanish": "suave",
+          "pronunciation": "суАве",
+          "ukrainian": "м'який",
+          "part_of_speech": "adjective",
+          "emoji": "🧸",
+          "sound_association": "те саме слово, що англ. suave — м'який, гладкий",
+          "example_es": "En Lviv los veranos son más suaves.",
+          "example_uk": "У Львові літо м'якше."
+        },
+        {
+          "spanish": "agradable",
+          "pronunciation": "аградАбле",
+          "ukrainian": "приємний",
+          "part_of_speech": "adjective",
+          "emoji": "😊",
+          "sound_association": "те саме слово, що англ. agreeable — приємний, до вподоби",
+          "example_es": "La primavera es tan agradable como el otoño.",
+          "example_uk": "Весна така ж приємна, як осінь."
+        },
+        {
+          "spanish": "desagradable",
+          "pronunciation": "десаградАбле",
+          "ukrainian": "неприємний",
+          "part_of_speech": "adjective",
+          "emoji": "😖",
+          "sound_association": "des- = «не-»: des + agradable — «неприємний»",
+          "example_es": "Cuando llueve y hace viento, el tiempo es desagradable.",
+          "example_uk": "Коли дощ і вітер, погода неприємна."
+        },
+        {
+          "spanish": "fresco/a",
+          "pronunciation": "фрЕско/ка",
+          "ukrainian": "прохолодний, свіжий",
+          "part_of_speech": "adjective",
+          "emoji": "🍃",
+          "sound_association": "«фрЕско» → «ФРЕШ» (свіжий сік) — свіжий, прохолодний",
+          "example_es": "Por la noche hace fresco.",
+          "example_uk": "Увечері прохолодно."
+        },
+        {
+          "spanish": "lluvioso/a",
+          "pronunciation": "льювьОсо/са",
+          "ukrainian": "дощовий",
+          "part_of_speech": "adjective",
+          "emoji": "🌧️",
+          "sound_association": "lluvia (дощ) + oso — як calor → caluroso: «повний дощу»",
+          "example_es": "Imagina un mes siempre lluvioso.",
+          "example_uk": "Уяви місяць, який завжди дощовий."
+        },
+        {
+          "spanish": "marcado/a",
+          "pronunciation": "маркАдо/да",
+          "ukrainian": "виразний, чітко окреслений",
+          "part_of_speech": "adjective",
+          "emoji": "✏️",
+          "sound_association": "«маркАдо» → «МАРКЕР»: виділено маркером — чітко видно",
+          "example_es": "En Lviv las estaciones son más marcadas.",
+          "example_uk": "У Львові пори року виразніші."
+        },
+        {
+          "spanish": "relativamente",
+          "pronunciation": "релятівамЕнте",
+          "ukrainian": "відносно",
+          "part_of_speech": "adverb",
+          "emoji": "⚖️",
+          "sound_association": "те саме слово, що англ. relatively — відносно",
+          "example_es": "Los inviernos son relativamente suaves.",
+          "example_uk": "Зими відносно м'які."
+        }
+      ]
+    },
+    {
+      "id": "lugares",
+      "title": "Опади, місця й слова з тексту",
+      "emoji": "🧭",
+      "words": [
+        {
+          "spanish": "la gota",
+          "pronunciation": "ла гОта",
+          "ukrainian": "крапля",
+          "part_of_speech": "noun",
+          "emoji": "💧",
+          "sound_association": "«гОта» → «ГОТОВО»: остання крапля — і склянка ГОТОВА",
+          "example_es": "Caen gotas de agua: llueve.",
+          "example_uk": "Падають краплі води: іде дощ."
+        },
+        {
+          "spanish": "el copo de nieve",
+          "pronunciation": "ель кОпо де ньЄве",
+          "ukrainian": "сніжинка",
+          "part_of_speech": "noun",
+          "emoji": "❄️",
+          "sound_association": "«кОпо» → «КУПА»: сніжинок падає ціла купа",
+          "example_es": "Caen copos de nieve: nieva.",
+          "example_uk": "Падають сніжинки: йде сніг."
+        },
+        {
+          "spanish": "la costa",
+          "pronunciation": "ла кОста",
+          "ukrainian": "узбережжя",
+          "part_of_speech": "noun",
+          "emoji": "🏖️",
+          "sound_association": "«кОста» → Коста-Брава — берег Іспанії",
+          "example_es": "En la costa las temperaturas son más suaves.",
+          "example_uk": "На узбережжі температури м'якші."
+        },
+        {
+          "spanish": "el interior",
+          "pronunciation": "ель інтеріОр",
+          "ukrainian": "внутрішня частина (країни)",
+          "part_of_speech": "noun",
+          "emoji": "🏞️",
+          "sound_association": "те саме слово, що «інтер'єр» — те, що всередині",
+          "example_es": "El interior puede tener inviernos fríos y veranos calurosos.",
+          "example_uk": "У внутрішніх районах бувають холодні зими й спекотне літо."
+        },
+        {
+          "spanish": "el norte / el sur",
+          "pronunciation": "ель нОрте / ель сур",
+          "ukrainian": "північ / південь",
+          "part_of_speech": "noun",
+          "emoji": "🧭",
+          "sound_association": "«нОрте» → «НОРД» (Nord), «сур» → англ. south («саут»)",
+          "example_es": "En el norte llueve más que en el sur.",
+          "example_uk": "На півночі дощів більше, ніж на півдні."
+        },
+        {
+          "spanish": "según",
+          "pronunciation": "сегУн",
+          "ukrainian": "залежно від, за",
+          "part_of_speech": "preposition",
+          "emoji": "📏",
+          "sound_association": "«сегУн» → «ШОГУН»: що скаже шогун, так і буде — залежно від нього",
+          "example_es": "El clima cambia mucho según la región.",
+          "example_uk": "Клімат сильно змінюється залежно від регіону."
+        },
+        {
+          "spanish": "principalmente",
+          "pronunciation": "прінсіпальмЕнте",
+          "ukrainian": "переважно, головним чином",
+          "part_of_speech": "adverb",
+          "emoji": "⭐",
+          "sound_association": "«прінсіпАль» → «ПРИНЦИПОВО, головне»; англ. principally",
+          "example_es": "Ucrania tiene un clima principalmente continental.",
+          "example_uk": "В Україні клімат переважно континентальний."
+        },
+        {
+          "spanish": "mismo/a",
+          "pronunciation": "мІсмо/ма",
+          "ukrainian": "той самий, однаковий",
+          "part_of_speech": "adjective",
+          "emoji": "🟰",
+          "sound_association": "«мІсмо» → «МІСТО»: те саме місто — той самий",
+          "example_es": "No toda España tiene el mismo clima.",
+          "example_uk": "Не вся Іспанія має однаковий клімат."
+        },
+        {
+          "spanish": "ofrecer",
+          "pronunciation": "офресЕр",
+          "ukrainian": "пропонувати",
+          "part_of_speech": "verb",
+          "emoji": "🎁",
+          "sound_association": "те саме слово, що англ. offer — пропонувати. У yo: ofrezco",
+          "example_es": "Te ofrecen un trabajo durante un año.",
+          "example_uk": "Тобі пропонують роботу на рік."
+        },
+        {
+          "spanish": "soportar",
+          "pronunciation": "сопортАр",
+          "ukrainian": "терпіти, переносити",
+          "part_of_speech": "verb",
+          "emoji": "😤",
+          "sound_association": "те саме слово, що англ. support — витримувати вагу, а отже терпіти",
+          "example_es": "No soporto el calor.",
+          "example_uk": "Я не переношу спеку."
+        },
+        {
+          "spanish": "la temperatura media",
+          "pronunciation": "ла температУра мЕдіа",
+          "ukrainian": "середня температура",
+          "part_of_speech": "noun",
+          "emoji": "📊",
+          "sound_association": "«мЕдіа» → «МЕДІАНА» — середина, середнє значення",
+          "example_es": "¿Cuál es la temperatura media en verano?",
+          "example_uk": "Яка середня температура влітку?"
+        }
+      ]
+    }
+  ]
+}
